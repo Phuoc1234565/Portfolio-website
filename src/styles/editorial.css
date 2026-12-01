@@ -1,0 +1,54 @@
+
+/* Portfolio polish: shared margins, editorial typography, and a more legible hierarchy. */
+header.site-header{background:color-mix(in srgb,var(--paper) 92%,transparent);color:var(--ink);border-color:var(--line);backdrop-filter:blur(15px)}
+.site-header .brand b,.site-header .header-inner nav a{color:var(--ink)}
+.site-header .header-inner nav a:is(:hover,[aria-current]){background:var(--panel);color:var(--accent)}
+.site-header .header-inner nav a::after,.site-header .progress{background:var(--accent)}
+.site-header .icon-btn{border-color:var(--line)}
+.site-header .icon-btn:hover{background:var(--panel)}
+.site-header :focus-visible{outline-color:var(--accent)}
+.intro-spread{width:min(77.5rem,calc(100% - var(--gutter)*2));margin:clamp(1.3rem,3vw,3rem) auto 0;grid-template-columns:1.02fr 1fr;gap:clamp(1.4rem,5vw,5.3rem);padding-bottom:clamp(1.8rem,3.4vw,3.7rem)}
+.spread-copy{padding:clamp(1.4rem,3.4vw,3.8rem) 0}
+.spread-salute{background:transparent;border:1px solid var(--line);border-radius:2rem;padding:.34rem .8rem;letter-spacing:.11em;text-transform:uppercase;font-size:.71rem}
+.intro-spread h1{font:550 clamp(3.25rem,6.6vw,6.5rem)/1.02 var(--serif);letter-spacing:-.082em}
+.intro-spread h1 em{font-style:italic;font-weight:480}
+.spread-bio{line-height:1.73;max-width:29rem}
+.hero-actions .btn{border-radius:2rem}
+.intro-spread .primary{background:var(--ink);color:var(--paper)}
+.intro-spread .primary:hover{background:var(--accent);color:var(--paper)}
+.spread-photo{min-height:clamp(25rem,38vw,35.5rem);border-radius:1.15rem;background:radial-gradient(ellipse at 54% 28%,#527762,#173e32 66%,#112e25);box-shadow:0 1.2rem 3rem #14362b18}
+.photo-orbits{background-image:radial-gradient(#badb9d45 1px,transparent 1px);background-size:23px 23px}
+.photo-orbits::before,.photo-orbits::after{border-color:#b1dd9b48}
+.photo-mat{width:min(58%,20.5rem);padding:.45rem;background:#d6e4b9;border-radius:.85rem;box-shadow:0 1.5rem 3.2rem #0b231c85;z-index:1}
+.photo-mat img{filter:none;mix-blend-mode:normal;border-radius:.52rem}
+.photo-index{position:absolute;z-index:1;left:1.3rem;bottom:1.02rem;color:#d6e4bb;font:600 clamp(.55rem,1vw,.69rem)/1.2 var(--sans);letter-spacing:.18em;text-transform:uppercase}
+#work{padding-top:clamp(2.3rem,4vw,3.6rem)}
+.game-spot{overflow:hidden;padding:clamp(1.25rem,3.5vw,3rem);border:1px solid var(--line);border-radius:1.1rem;background:var(--panel);gap:clamp(1.4rem,4vw,3.5rem)}
+.game-spot h2{font-size:clamp(2.7rem,5.4vw,5rem)}
+.game-spot .tags{margin-bottom:1.2rem}
+.game-spot .btn{border-radius:2rem}
+.game-spot .map-panel{align-self:stretch;display:grid;align-content:center;max-width:none;border-radius:.8rem}
+.spot-notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin:1.15rem 0 0;padding-top:1rem;border-top:1px solid var(--line)}
+.spot-notes span{display:block;color:var(--muted);font-size:.79rem}
+.spot-notes strong{color:var(--ink);font-size:.88rem}
+.work .catalog-head{padding-top:clamp(2.2rem,4vw,3.6rem)}
+.project-copy{min-width:0}
+.projects-grid{gap:1rem}
+.projects-grid .project-card{height:100%;border:1px solid var(--line);border-radius:.8rem;padding:clamp(1rem,2vw,1.55rem);background:color-mix(in srgb,var(--panel) 35%,var(--paper));transition:background .2s,border-color .2s}
+.projects-grid .project-card:is(:hover,:focus-within){border-color:var(--accent);background:var(--panel)}
+.project-card h3{margin:.35rem 0 .5rem;font-size:clamp(1.55rem,2.45vw,2.15rem)}
+.project-card .project-cover{border-radius:.55rem;overflow:hidden;background:var(--panel)}
+.catalog-copy p{margin-top:.45rem;color:var(--muted)}
+.work .search-label{max-width:100%}
+@media(max-width:800px){.game-spot{grid-template-columns:1fr}.spot-notes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:759px){
+  .site-header .header-inner nav{background:var(--paper);border-color:var(--line)}
+  .intro-spread{grid-template-columns:1fr;gap:.85rem;margin-top:0}
+  .spread-copy{padding:1.6rem 0 .55rem}
+  .intro-spread h1{font-size:clamp(2.9rem,12vw,4.65rem);letter-spacing:-.07em}
+  .spread-salute{margin-bottom:.85rem}
+  .spread-bio{margin:.85rem 0 1.05rem}
+  .spread-photo{min-height:0;height:clamp(16rem,69vw,22rem)}
+  .photo-mat{width:min(51vw,16rem)}
+  .photo-index{left:.75rem;bottom:.7rem}
+}

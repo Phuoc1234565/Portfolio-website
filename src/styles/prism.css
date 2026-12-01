@@ -1,0 +1,262 @@
+
+/* Color treatment stays behind the content; all movement is opt-in through the
+   existing page motion preference, not a new control or an extra render loop. */
+:root {
+  --prism: linear-gradient(100deg, #2fa88a 2%, #70b8e0 35%, #ac8adc 65%, #edab70 98%);
+  --work-ink: #584099;
+  --skills-ink: #206b79;
+}
+:root[data-theme="dark"] { --work-ink: #d2b6fd; --skills-ink: #91dbe4; }
+#main {
+  display: flow-root;
+  background:
+    radial-gradient(ellipse 48rem 32rem at 2% 0%, #86d9b632, transparent 74%),
+    radial-gradient(ellipse 43rem 27rem at 98% 2%, #bca7ed3d, transparent 76%),
+    radial-gradient(ellipse 39rem 31rem at 85% 18%, #f3c39623, transparent 79%),
+    var(--paper);
+}
+.site-header .progress { background: var(--prism); height: 3px; }
+.site-header .header-inner nav a::after { background: var(--prism); }
+.spread-copy .spread-salute {
+  background: color-mix(in srgb, var(--paper) 68%, #89d8b7);
+  border-color: color-mix(in srgb, var(--line), #64bb9b 35%);
+}
+.intro-spread h1 em {
+  color: var(--accent);
+}
+@supports (background-clip: text) {
+  .intro-spread h1 em {
+    background: linear-gradient(108deg, var(--accent) 8%, var(--skills-ink) 46%, var(--work-ink) 90%);
+    background-clip: text;
+    color: transparent;
+  }
+}
+.game-spot {
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 88% 96%, #b696f030, transparent 65%),
+    radial-gradient(ellipse at 2% 3%, #edbd7a43, transparent 57%),
+    var(--panel);
+  border-color: color-mix(in srgb, var(--line), #ac8adc 46%);
+}
+.game-spot::before {
+  content: ''; position: absolute; inset: 0 0 auto; height: 3px; background: var(--prism);
+  transform-origin: left; pointer-events: none;
+}
+.game-spot h2 em { color: var(--work-ink); }
+.game-spot .map-panel {
+  background-color: #163b3c;
+  box-shadow: inset 0 0 4rem #9f87f02a, 0 .75rem 1.75rem #172d3a20;
+}
+.catalog-copy .display em { color: var(--work-ink); }
+.catalog-copy::after { width: 4rem; height: 3px; border-radius: 1rem; background: var(--prism); }
+.search-label input { border-radius: .7rem; }
+.search-label input:focus { border-color: var(--work-ink); }
+.work .filters button[aria-pressed="true"] {
+  color: #fff;
+  background: linear-gradient(105deg, #255d56, #54418b);
+  box-shadow: 0 .25rem .8rem #47347528;
+}
+.work .projects-grid .project-card {
+  --card-color: #ab8de2;
+  --card-ink: var(--work-ink);
+  position: relative;
+  background:
+    radial-gradient(ellipse at 0% 0%, color-mix(in srgb, var(--card-color) 20%, transparent), transparent 73%),
+    var(--paper);
+  border-color: color-mix(in srgb, var(--line), var(--card-color) 45%);
+}
+.work .projects-grid .project-card[data-kind="web"] { --card-color: #71bd9f; --card-ink: var(--accent); }
+.work .projects-grid .project-card[data-kind="android"] { --card-color: #72b8de; --card-ink: var(--skills-ink); }
+.work .projects-grid .project-card[data-kind="game"] { --card-color: #dfab69; --card-ink: #895027; }
+[data-theme="dark"] .work .projects-grid .project-card[data-kind="game"] { --card-ink: #ffd198; }
+.project-card .category { color: var(--card-ink); }
+.project-card .project-symbol {
+  background: color-mix(in srgb, var(--paper), var(--card-color) 37%);
+  color: var(--card-ink);
+  border-radius: .65rem;
+}
+.project-card .project-cover {
+  background: color-mix(in srgb, var(--paper), var(--card-color) 26%);
+}
+.work .projects-grid .project-card:is(:focus-within,:hover) {
+  border-color: var(--card-ink);
+  box-shadow: 0 .85rem 1.9rem color-mix(in srgb, var(--card-color) 29%, transparent);
+}
+.skills.section {
+  background:
+    radial-gradient(ellipse at 16% 84%, #91d9b52f, transparent 50%),
+    radial-gradient(ellipse at 88% 0%, #9cacf33d, transparent 55%),
+    var(--panel);
+}
+.skills .display em { color: var(--skills-ink); }
+.skill-groups { display: grid; gap: .8rem; }
+.skills .skill-row {
+  --skill-color: #b2df8e;
+  border: 1px solid color-mix(in srgb, var(--line), var(--skill-color) 47%);
+  border-radius: .85rem;
+  padding: .95rem 1.1rem;
+  background: linear-gradient(120deg, color-mix(in srgb, var(--paper), var(--skill-color) 18%), var(--paper));
+}
+.skills .skill-row:nth-child(2) { --skill-color: #86c9ef; }
+.skills .skill-row:nth-child(3) { --skill-color: #b99ce6; }
+.skills .skill-row:nth-child(4) { --skill-color: #f5bf86; }
+.skill-row h3::after { background: var(--skill-color); width: 1.8rem; opacity: 1; }
+.skill-row ul { gap: .45rem; }
+.skills .skill-row li {
+  border-radius: 2rem; padding: .28rem .65rem; font-size: .87rem;
+  background: color-mix(in srgb, var(--paper), var(--skill-color) 12%);
+  border: 1px solid color-mix(in srgb, var(--line), var(--skill-color) 42%);
+}
+.skills .skill-row li:hover { background: color-mix(in srgb, var(--paper), var(--skill-color) 26%); }
+.site-footer#contact {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  border-top: 3px solid transparent;
+  border-image: var(--prism) 1;
+  background: #102922;
+}
+.site-footer::before, .site-footer::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: -1;
+}
+.site-footer::before {
+  background:
+    radial-gradient(ellipse 65% 110% at 6% 5%, #296b61de, transparent 87%),
+    radial-gradient(ellipse 70% 120% at 102% 100%, #51477e, transparent 86%);
+}
+.site-footer::after {
+  background: repeating-linear-gradient(132deg, transparent 0 29px, #b9ebec1b 30px, transparent 31px 52px);
+  mask-image: radial-gradient(ellipse at 86% 82%, #000, transparent 73%);
+}
+.site-footer .footer-copy h2 em { color: #c5edbf; }
+.site-footer .footer-links .contact-main { background: linear-gradient(100deg, #def5b5, #a9e8da); border-color: transparent; }
+.site-footer .footer-links .contact-main:is(:hover,:focus-visible) { background: linear-gradient(100deg,#f1ffcc,#c2faed); }
+.site-footer .footer-links .contact-row:not(.contact-main) { background: #111e3440; border-color: #c4e0e181; }
+.site-footer .footer-links .contact-row:not(.contact-main):is(:hover,:focus-visible) { background: #5a579967; }
+@keyframes prism-sweep { from { transform: scaleX(.12); opacity: .32; } to { transform: scaleX(1); opacity: 1; } }
+@keyframes aurora-drift { from { transform: translateX(-5%) scale(1.12); } to { transform: translateX(5%) scale(1.25); } }
+@keyframes glass-arrive {
+  from { opacity: .28; translate: 0 var(--reveal-origin, 40px); scale: .964; }
+  to { opacity: 1; translate: 0 0; scale: 1; }
+}
+:root[data-paused="false"] .game-spot.reveal-playing::before { animation: prism-sweep 1.2s .14s cubic-bezier(.16,.8,.2,1) both; }
+:root[data-paused="false"] :is(.skills .skill-row,.footer-links).reveal-playing:not(:focus-within) { animation-name: glass-arrive; }
+:root[data-paused="false"] .site-footer:has(.footer-copy.reveal-playing,.footer-links.reveal-playing)::before {
+  animation: aurora-drift 8s ease-in-out infinite alternate;
+}
+:root[data-paused="false"] .footer-links .contact-row { transition: background .24s ease, border-color .24s ease; }
+@supports (animation-timeline: view()) {
+  @keyframes prisma-lines { from { opacity: .22; transform: translateY(28px); } to { opacity: .88; transform: translateY(-20px); } }
+  :root[data-paused="false"] .site-footer::after {
+    animation: prisma-lines linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 60%;
+  }
+}
+@media (max-width: 480px) {
+  .skills .skill-row { padding-inline: .78rem; }
+  .skills .skill-row li { padding-inline: .47rem; }
+}
+
+@media (forced-colors: active) {
+  .intro-spread h1 em { background: none; color: CanvasText; }
+}
+
+/* Moving light is separate from the portrait and all interactive content. */
+.cosmic-atmosphere {
+  position:absolute; inset:0; overflow:clip; pointer-events:none; z-index:1;
+}
+.cosmic-mist {
+  position:absolute; inset:-17%;
+  background:
+    radial-gradient(ellipse 40% 34% at 18% 30%, #5071ed59, transparent 75%),
+    radial-gradient(ellipse 37% 43% at 84% 71%, #42dfc357, transparent 77%),
+    radial-gradient(ellipse 34% 33% at 87% 16%, #c18cff63, transparent 85%),
+    radial-gradient(ellipse 32% 22% at 23% 82%, #fb9b6250, transparent 85%);
+  opacity:.57;
+}
+.cosmic-star {
+  position:absolute; width:clamp(6px,1vw,13px); aspect-ratio:1; opacity:.38;
+  left:var(--star-x); top:var(--star-y);
+  background: radial-gradient(circle, #f1ffff 4%, #8cffe9 24%, transparent 69%);
+}
+.cosmic-star::after {
+  content:''; position:absolute; inset:0; background:#ebfff9;
+  clip-path:polygon(50% 0,56% 43%,100% 50%,56% 57%,50% 100%,43% 57%,0 50%,43% 43%);
+}
+.cosmic-star:nth-of-type(even) { width:clamp(4px,.65vw,9px); }
+.cosmic-comet {
+  display:none; position:absolute; width:clamp(42px,12vw,120px); height:2px;
+  left:var(--comet-x); top:var(--comet-y);
+  background:linear-gradient(90deg, transparent, #a2caf266 54%, #c4f3f5 92%, #fff);
+  transform-origin:right center; border-radius:100%; opacity:0;
+}
+.cosmic-comet::after {
+  content:''; position:absolute; inset:-2px -1px auto auto; width:6px; aspect-ratio:1;
+  border-radius:50%; background:#e3ffff; box-shadow:0 0 10px 2px #8ae8ffae;
+}
+@keyframes cosmic-drift {
+  from { transform:translate(-6%,-2%) rotate(-8deg) scale(1); opacity:.42; }
+  to { transform:translate(6%,3%) rotate(9deg) scale(1.14); opacity:.88; }
+}
+@keyframes cosmic-twinkle {
+  from { opacity:.31; scale:.72; }
+  to { opacity:.97; scale:1.18; }
+}
+@keyframes cosmic-pass {
+  0%, 57% { opacity:0; transform:translate(-30px,-18px) rotate(26deg) scaleX(.48); }
+  63% { opacity:.91; }
+  77%, 100% { opacity:0; transform:translate(var(--comet-distance, 130px),65px) rotate(26deg) scaleX(1); }
+}
+[data-paused="false"] .cosmic-mist { animation:cosmic-drift 6s ease-in-out infinite alternate; }
+[data-paused="false"] .cosmic-star { animation:cosmic-twinkle var(--star-time) var(--star-delay) ease-in-out infinite alternate; }
+[data-paused="false"] .cosmic-comet { display:block; animation:cosmic-pass 7.2s var(--comet-delay) linear infinite; }
+[data-paused="false"] .is-offscreen .cosmic-atmosphere > * { animation-play-state:paused; }
+
+@keyframes cinematic-in {
+  0% { opacity:.37; translate:0 calc(var(--reveal-origin, 40px) * 1.05); scale:.974; }
+  70% { opacity:1; }
+  100% { opacity:1; translate:0 0; scale:1; }
+}
+@keyframes cinematic-project {
+  0% { opacity:.44; translate:var(--card-entry-x, -15px) calc(var(--reveal-origin, 40px) * .74); scale:.967; }
+  100% { opacity:1; translate:0 0; scale:1; }
+}
+@keyframes cinematic-sheen {
+  0% { transform:translateX(-110%) skewX(-20deg); opacity:0; }
+  28% { opacity:.82; }
+  100% { transform:translateX(330%) skewX(-20deg); opacity:0; }
+}
+@keyframes cinematic-underline {
+  from { transform:scaleX(.12); opacity:.4; }
+  to { transform:scaleX(1); opacity:1; }
+}
+:root[data-paused="false"] :is(.game-spot,.catalog-copy,.skill-layout > :first-child,.skill-row,.footer-copy,.footer-links).reveal-playing:not(:focus-within) {
+  animation-name:cinematic-in;
+  animation-duration:.98s;
+}
+:root[data-paused="false"] .projects-grid .project-card.reveal-playing:not(:focus-within) {
+  animation-name:cinematic-project;
+  animation-duration:.88s;
+}
+.projects-grid .project-card:nth-child(even) { --card-entry-x:15px; }
+.project-card, .skill-row { isolation:isolate; overflow:clip; }
+:root[data-paused="false"] :is(.project-card,.skill-row).reveal-playing::after {
+  content:''; position:absolute; z-index:-1; inset:0 auto 0 0; width:36%; pointer-events:none;
+  background:linear-gradient(90deg, transparent, color-mix(in srgb,var(--card-color,var(--skill-color)) 26%,transparent), transparent);
+  animation:cinematic-sheen 1.06s calc(var(--reveal-delay, 0ms) + 70ms) ease-out both;
+}
+.skill-row { position:relative; }
+:root[data-paused="false"] :is(.catalog-copy,.skill-row).reveal-playing :is(h3)::after,
+:root[data-paused="false"] .catalog-copy.reveal-playing::after {
+  animation:cinematic-underline .82s .19s cubic-bezier(.2,.75,.2,1) both;
+}
+:root[data-paused="false"] .site-footer:has(.footer-copy.reveal-playing,.footer-links.reveal-playing)::before {
+  animation-duration:5.5s;
+}
+@media (max-width: 600px) {
+  .cosmic-atmosphere { --comet-distance:100px; }
+  .projects-grid .project-card:nth-child(n) { --card-entry-x:0px; }
+}
