@@ -3,9 +3,14 @@ import type { Project } from '../data/projects'
 import Icon from './Icon.vue'
 defineProps<{ project: Project; revealIndex: number }>()
 const emit = defineEmits<{ detail: [project: Project, trigger: HTMLElement] }>()
+function openCard(event: MouseEvent, project: Project) {
+  if (!(event.target instanceof Element) || event.target.closest('a,button')) return
+  const button = (event.currentTarget as HTMLElement).querySelector<HTMLButtonElement>('button[aria-haspopup="dialog"]')
+  if (button) emit('detail', project, button)
+}
 </script>
 <template>
-  <article class="project-card" :data-project="project.slug" :data-kind="project.category.toLowerCase()" v-reveal="revealIndex">
+  <article class="project-card" :data-project="project.slug" :data-kind="project.category.toLowerCase()" v-reveal="revealIndex" @click="openCard($event, project)">
     <div v-if="!project.cover" class="project-symbol" :class="project.category.toLowerCase()"><Icon :name="project.category === 'Android' ? 'scan' : project.slug === 'fruit' ? 'fruit' : 'book'"/></div>
     <div class="project-copy">
       <p class="category"><span v-if="project.featured" class="category-mark" aria-hidden="true"></span>{{ project.featured ? 'Tiêu điểm' + ' / ' : '' }}{{ project.category }}</p>

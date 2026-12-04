@@ -26,7 +26,7 @@ import Icon from './Icon.vue'
       <div class="footer-bottom">
         <small>© {{ profile.fullName }}</small>
         <div>
-          <a href="#top">Về đầu trang <span aria-hidden="true">↑</span></a>
+          <a href="/#top">Về đầu trang <span aria-hidden="true">↑</span></a>
         </div>
       </div>
     </div>

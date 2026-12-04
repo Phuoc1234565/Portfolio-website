@@ -17,6 +17,7 @@ export interface Project {
   coverAlt?: string
   gallery?: { src: string; caption: string }[]
   repoUrl?: string
+  video?: { src: string; label: string }
   demoUrl?: string
   demoNote?: string
   featured: boolean

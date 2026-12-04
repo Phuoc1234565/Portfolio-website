@@ -3,7 +3,7 @@ import { computed, ref } from 'vue'
 import { projects, type Project } from '../data/projects'
 import { profile } from '../data/profile'
 import ProjectCard from './ProjectCard.vue'
-import ProjectDetail from './ProjectDetail.vue'
+import ProjectConfirm from './ProjectConfirm.vue'
 import FantasyMap from './FantasyMap.vue'
 import '../styles/projects.css'
 
@@ -12,7 +12,7 @@ const selected = ref('Tất cả'), query = ref('')
 const normalized = (s:string) => s.toLocaleLowerCase('vi').normalize('NFD').replace(/\p{M}/gu,'').replace(/đ/g,'d').trim()
 const matching = computed(()=>projects.filter(p=>normalized([p.title,...p.stack].join(' ')).includes(normalized(query.value))))
 const filtered = computed(()=>matching.value.filter(p=>selected.value==='Tất cả'||p.category===selected.value))
-const detail = ref<InstanceType<typeof ProjectDetail>>()
+const detail = ref<InstanceType<typeof ProjectConfirm>>()
 const game = projects.find(p=>p.featured)!
 function show(item:Project, trigger:HTMLElement){ detail.value?.show(item,trigger) }
 function reset(){selected.value='Tất cả';query.value=''}
@@ -33,6 +33,6 @@ function reset(){selected.value='Tất cả';query.value=''}
     <p class="catalog-result" role="status"><span :key="filtered.length">{{ filtered.length }} / {{ projects.length }} dự án</span></p>
     <TransitionGroup name="catalog" tag="div" class="projects-grid grid md:grid-cols-2" :class="{single:filtered.length===1}"><ProjectCard v-for="(item, index) in filtered" :key="item.slug" :project="item" :reveal-index="index" @detail="show"/></TransitionGroup>
     <div v-if="!filtered.length" class="empty"><p>Không tìm thấy dự án phù hợp.</p><button class="text-button" @click="reset">Xóa bộ lọc</button></div>
-    <a class="more-link" :href="profile.repositories">Xem thêm trên GitHub</a><ProjectDetail ref="detail"/>
+    <a class="more-link" :href="profile.repositories">Xem thêm trên GitHub</a><ProjectConfirm ref="detail"/>
   </section>
 </template>

@@ -4,6 +4,13 @@ import SiteHeader from './components/SiteHeader.vue'
 import HeroSection from './components/HeroSection.vue'
 import ProjectsSection from './components/ProjectsSection.vue'
 import SiteFooter from './components/SiteFooter.vue'
+import ProjectPage from './components/ProjectPage.vue'
+import { projects } from './data/projects'
+import './styles/project-page.css'
+
+const detailRoute = location.pathname.startsWith('/du-an/')
+const activeProject = detailRoute ? projects.find(item => location.pathname.replace(/\/$/, '') === '/du-an/' + item.slug) : undefined
+if (activeProject) document.title = activeProject.title + ' · Nguyễn Thế Phước'
 import { skills } from './data/skills'
 
 const system = window.matchMedia('(prefers-reduced-motion: reduce)')
@@ -21,6 +28,8 @@ onMounted(() => {
 })
 </script>
 <template>
+  <ProjectPage v-if="detailRoute" :project="activeProject"/>
+  <template v-else>
   <a class="skip-link" href="#main">Đến nội dung chính</a>
   <div id="top"></div><SiteHeader/>
   <main id="main" tabindex="-1">
@@ -46,4 +55,5 @@ onMounted(() => {
     </section>
   </main>
   <SiteFooter/>
+  </template>
 </template>
