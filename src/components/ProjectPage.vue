@@ -4,6 +4,7 @@ import type { Project } from '../data/projects'
 import FantasyMap from './FantasyMap.vue'
 import FlowerMark from './FlowerMark.vue'
 import Icon from './Icon.vue'
+import ProjectTechChip from './ProjectTechChip.vue'
 import SiteFooter from './SiteFooter.vue'
 import '../styles/project-page.css'
 
@@ -74,11 +75,11 @@ const tech = computed(() => stack.value.filter(tag => !languages.has(tag)))
         </section>
       </div>
       <aside class="case-meta" aria-label="Thông tin kỹ thuật">
-        <div v-if="code.length"><h2>Ngôn ngữ</h2><ul><li v-for="tag in code" :key="tag">{{ tag }}</li></ul></div>
-        <div v-if="tech.length"><h2>Công nghệ</h2><ul><li v-for="tag in tech" :key="tag">{{ tag }}</li></ul></div>
-        <div v-if="project.role"><h2>Vai trò của mình</h2><p>{{ project.role }}</p></div>
-        <div v-if="project.slug === 'fantasy'"><h2>Tiến độ</h2><a class="more-link" href="https://github.com/Phuoc1234565/Game-2D-Fantasy-RPG-/commit/c1a161cfaa57e49c28830d9e3ee78cf90383c9d7">Xem thay đổi ở GĐ2</a></div>
-        <div v-if="!project.video"><h2>Video demo</h2><p>Chưa có video công khai cho dự án này.</p></div>
+        <div v-if="code.length"><h2><span class="case-meta-heading-mark case-meta-heading-mark--green" aria-hidden="true"><Icon name="code"/></span>Ngôn ngữ</h2><ul><li v-for="tag in code" :key="tag" class="case-chip-item"><ProjectTechChip :tag="tag"/></li></ul></div>
+        <div v-if="tech.length"><h2><span class="case-meta-heading-mark case-meta-heading-mark--blue" aria-hidden="true"><Icon name="layers"/></span>Công nghệ</h2><ul><li v-for="tag in tech" :key="tag" class="case-chip-item"><ProjectTechChip :tag="tag"/></li></ul></div>
+        <div v-if="project.role"><h2><span class="case-meta-heading-mark case-meta-heading-mark--violet" aria-hidden="true"><Icon name="person"/></span>Vai trò của mình</h2><p>{{ project.role }}</p></div>
+        <div v-if="project.slug === 'fantasy'"><h2><span class="case-meta-heading-mark case-meta-heading-mark--green" aria-hidden="true"><Icon name="route"/></span>Tiến độ</h2><a class="more-link" href="https://github.com/Phuoc1234565/Game-2D-Fantasy-RPG-/commit/c1a161cfaa57e49c28830d9e3ee78cf90383c9d7">Xem thay đổi ở GĐ2</a></div>
+        <div v-if="!project.video"><h2><span class="case-meta-heading-mark case-meta-heading-mark--amber" aria-hidden="true"><Icon name="video"/></span>Video demo</h2><p>Chưa có video công khai cho dự án này.</p></div>
       </aside>
     </div>
   </main>
