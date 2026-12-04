@@ -21,3 +21,11 @@
 .empty{padding:2rem 0;border-block:1px solid var(--line)}
 @media(max-width:800px){.game-spot{grid-template-columns:1fr}.map-panel{max-width:44rem}}
 
+
+.project-card[data-project="music-app"] .project-cover { display:grid; place-items:center; padding:clamp(.75rem,2vw,1.35rem); background:radial-gradient(ellipse at 60% 30%, #493221, #191a20 72%); }
+.project-card[data-project="music-app"] .project-cover img { height:clamp(11rem,26vw,17rem); width:auto; aspect-ratio:9/16; object-fit:contain; border:1px solid #ffffff36; border-radius:.65rem; box-shadow:0 8px 24px #0007; }
+.project-gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.7rem; margin-block:1.2rem; }
+.project-gallery figure { margin:0; min-width:0; }
+.project-gallery img { width:100%; height:auto; display:block; border-radius:.6rem; border:1px solid #8886; background:#171920; }
+.project-gallery figcaption { margin-top:.4rem; font-size:.8rem; line-height:1.4; }
+@media (max-width:480px) { .project-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); } }

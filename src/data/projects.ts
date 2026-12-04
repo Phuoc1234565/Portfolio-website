@@ -1,3 +1,6 @@
+import musicHome from '../assets/music/home.png'
+import musicPlayer from '../assets/music/player.png'
+import musicLibrary from '../assets/music/library.png'
 import quizCover from '../assets/quiz.webp'
 import { profile } from './profile'
 import { fantasy } from './fantasy'
@@ -12,6 +15,7 @@ export interface Project {
   highlights: string[]
   cover?: string
   coverAlt?: string
+  gallery?: { src: string; caption: string }[]
   repoUrl?: string
   demoUrl?: string
   demoNote?: string
@@ -21,6 +25,26 @@ export interface Project {
 
 export const projects: Project[] = [
   fantasy,
+  {
+    slug: 'music-app', title: 'MusicApp', category: 'Android', featured: false,
+    summary: 'App nghe nhạc Android với thư viện cá nhân, tìm nhạc Việt trên Audius và karaoke từng chữ cho bài có dữ liệu đồng bộ.',
+    role: 'Phát triển giao diện Android, trình phát, thư viện và luồng nhập lời karaoke.',
+    stack: ['Java', 'Android XML', 'Media3', 'Audius API', 'Firebase'],
+    cover: musicHome,
+    coverAlt: 'Trang chủ MusicApp tông than chì và hổ phách với mục Nghe nhạc Việt.',
+    gallery: [
+      { src: musicHome, caption: 'Trang chủ' },
+      { src: musicPlayer, caption: 'Trình phát' },
+      { src: musicLibrary, caption: 'Thư viện' },
+    ],
+    caseStudy: [
+      { title: 'Android', body: 'Media3 ExoPlayer và MediaSession điều khiển phát nhạc. Karaoke đọc thời điểm từng chữ từ Enhanced LRC của đúng bản thu.' },
+      { title: 'Backend', body: 'Firebase Authentication quản lý đăng nhập. Audius API tìm và phát nhạc. Dự án không có server tự viết.' },
+      { title: 'Database', body: 'Cloud Firestore (Firebase) lưu danh mục bài hát, hồ sơ, yêu thích, lịch sử và playlist. SharedPreferences giữ một số dữ liệu và thiết lập trên thiết bị.' },
+    ],
+    highlights: ['Tìm kiếm tiếng Việt không dấu, hẹn giờ ngủ và thư viện cá nhân.', 'Lời chưa đồng bộ vẫn đọc được, không tô chữ theo mốc đoán.'],
+    repoUrl: 'https://github.com/Phuoc1234565/MusicApp',
+  },
   {
     slug: 'quiz', title: 'Thư viện trắc nghiệm', category: 'Web', featured: false,
     summary: 'Một nơi để ôn theo chương, làm đề thử và hiểu vì sao một đáp án đúng.',

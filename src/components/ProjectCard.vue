@@ -5,7 +5,7 @@ defineProps<{ project: Project; revealIndex: number }>()
 const emit = defineEmits<{ detail: [project: Project, trigger: HTMLElement] }>()
 </script>
 <template>
-  <article class="project-card" :data-kind="project.category.toLowerCase()" v-reveal="revealIndex">
+  <article class="project-card" :data-project="project.slug" :data-kind="project.category.toLowerCase()" v-reveal="revealIndex">
     <div v-if="!project.cover" class="project-symbol" :class="project.category.toLowerCase()"><Icon :name="project.category === 'Android' ? 'scan' : project.slug === 'fruit' ? 'fruit' : 'book'"/></div>
     <div class="project-copy">
       <p class="category"><span v-if="project.featured" class="category-mark" aria-hidden="true"></span>{{ project.featured ? 'Tiêu điểm' + ' / ' : '' }}{{ project.category }}</p>
