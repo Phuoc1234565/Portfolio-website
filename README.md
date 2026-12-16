@@ -72,3 +72,10 @@ Chrome và Playwright được dùng để kiểm tra ở chiều rộng 390, 76
 ## CV công khai
 
 Repo chỉ chứa mã nguồn, không kèm PDF CV cá nhân. Để bật nút tải trong bản build riêng, đặt bản PDF đã duyệt để công khai tại `public/cv/nguyen-the-phuoc-cv.pdf` rồi chạy lại build. Website tự ẩn nút tải khi thiếu tệp.
+
+## Giao diện hồ sơ dự án
+
+- `src/data/catalog.json`: danh mục 14 dự án, nội dung và bằng chứng công khai. `public/project-media/` giữ các ảnh/video demo được dùng trong giao diện, không chứa tài khoản thử nghiệm hoặc cấu hình môi trường.
+- `src/styles/portfolio-ux.css`: nền giấy xám/xanh, chữ sans hỗ trợ tiếng Việt, một điểm nhấn 3D ở phần giới thiệu, bố cục danh sách dễ quét. Tôn trọng thiết lập giảm chuyển động của hệ thống; có thể thử `?motion=reduce` hoặc `?motion=full`.
+- `npm ci`, `npm run build`, `npm run preview`. Build tạo metadata, đường dẫn tĩnh cho từng dự án và sitemap. CV không nằm trên Git; chỉ bật `VITE_PUBLIC_CV=verified` khi cung cấp bản công khai đã kiểm duyệt ở `public/cv/nguyen-the-phuoc-cv.pdf`, hoặc cấu hình `VITE_PUBLIC_CV_URL` tới bản công khai được duyệt. Không thêm CV gốc vào Git.
+- Kiểm trên browser ở 320/390/768/1440 px: tìm kiếm có/không dấu, bộ lọc, bàn phím + Escape mở hồ sơ, quay lại giữ lọc, mục lục dự án, gallery, giao diện tối và chế độ giảm chuyển động. Video Nhịp Club có 12 chương; TrọTDMU giữ menu 720p/480p và tua nhanh.

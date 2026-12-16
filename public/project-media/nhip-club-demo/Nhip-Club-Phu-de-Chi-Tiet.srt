@@ -1,0 +1,396 @@
+1
+00:00:00,000 --> 00:00:03,040
+Đây là Nhịp Club, hệ thống quản lý phòng tập theo chi
+nhánh.
+
+2
+00:00:03,583 --> 00:00:09,583
+Bản quay dùng dữ liệu giả lập. Ta sẽ đi từ trang khách
+tới quầy, hội viên, huấn luyện viên, quản lý và quản
+trị.
+
+3
+00:00:10,417 --> 00:00:14,577
+Khách xem bảng giá theo cơ sở, từ vé một ngày đến gói
+sinh viên và thẻ tháng.
+
+4
+00:00:15,125 --> 00:00:18,565
+Gói tự tập mua riêng được, không cần mua kèm buổi huấn
+luyện cá nhân.
+
+5
+00:00:19,375 --> 00:00:22,895
+Chọn một gói sẽ dẫn xuống thông tin chi nhánh để đăng
+ký tại quầy.
+
+6
+00:00:23,417 --> 00:00:27,577
+Trang công khai không thu tiền. Hội viên đã có tài
+khoản có lối đăng nhập riêng.
+
+7
+00:00:28,417 --> 00:00:34,657
+Tại quầy, lễ tân tạo hồ sơ cho khách mới. Sau khi lưu,
+có thể tìm lại theo tên, kể cả khi gõ không dấu.
+
+8
+00:00:35,458 --> 00:00:38,978
+Chọn hội viên và vé gym một ngày. Hợp đồng tạo xong
+vẫn chờ thu.
+
+9
+00:00:39,500 --> 00:00:45,180
+Nút thu tiền trong môi trường này chỉ mô phỏng. Khi
+xác nhận, vé hiệu lực trong hai mươi bốn giờ tại đúng
+chi nhánh.
+
+10
+00:00:46,000 --> 00:00:52,160
+Quầy cũng có thể tạo gói mới. Chọn loại gói, thời hạn,
+giá và quyền lợi, chẳng hạn vào cửa, lớp nhóm, bảo lưu
+hoặc chuyển nhượng.
+
+11
+00:00:52,708 --> 00:00:55,588
+Chỉ gói được bật hiển thị mới xuất hiện trên bảng giá
+công khai.
+
+12
+00:00:56,417 --> 00:00:58,977
+Trên điện thoại, hội viên đưa mã động cho lễ tân.
+
+13
+00:00:59,500 --> 00:01:03,740
+Quầy có thể quét bằng camera. Ở bước này mình dùng ô
+mã thử của môi trường demo.
+
+14
+00:01:04,542 --> 00:01:08,702
+Kết quả check-in được ghi vào lịch sử. Làm mới trình
+duyệt vẫn thấy lượt vào của khách.
+
+15
+00:01:09,250 --> 00:01:13,250
+Gói tập quyết định quyền vào cửa. Lượt vào không phải
+là một buổi huấn luyện cá nhân.
+
+16
+00:01:14,083 --> 00:01:18,243
+Hội viên mở gói vừa mua và tải hợp đồng PDF ngay trong
+tài khoản của mình.
+
+17
+00:01:18,792 --> 00:01:21,832
+Khi cần kiểm tra lại ngày hiệu lực, không phải nhờ
+quầy tra cứu.
+
+18
+00:01:22,667 --> 00:01:30,347
+Trang hội viên ưu tiên các việc hay dùng. Có thể mở mã
+vào cửa, xem gói, xem lịch và theo dõi tiến độ mà
+không cần dùng bảng điều khiển nhân viên.
+
+19
+00:01:31,167 --> 00:01:34,687
+Ở ví dụ tiếp theo, Mai bắt đầu với một gói huấn luyện
+cá nhân mười buổi.
+
+20
+00:01:35,208 --> 00:01:38,648
+Màn hình hợp đồng cho biết gói đã hoạt động và số buổi
+còn lại.
+
+21
+00:01:39,458 --> 00:01:42,338
+Sau khi ghi nhận lượt vào, thử gửi lại đúng mã vừa
+quét.
+
+22
+00:01:42,875 --> 00:01:47,755
+Quầy từ chối mã đã dùng. Mở gói của Mai sau khi check-
+in, số dư vẫn là mười trên mười.
+
+23
+00:01:48,583 --> 00:01:52,903
+Đây là điểm quan trọng: quét mã chỉ ghi lượt vào cửa.
+Nó không trừ buổi trong gói huấn luyện.
+
+24
+00:01:53,458 --> 00:01:56,178
+Hội viên còn có thể xem và tải hợp đồng của mình.
+
+25
+00:01:57,000 --> 00:02:02,200
+Mai chọn huấn luyện viên và một giờ tập. Hệ thống giữ
+một buổi cho lịch vừa đặt, nhưng chưa trừ buổi đã mua.
+
+26
+00:02:02,750 --> 00:02:04,750
+Nếu đặt lại cùng giờ thì lịch trùng bị chặn.
+
+27
+00:02:05,583 --> 00:02:10,303
+Huấn luyện viên vào lịch của mình. Để không phải chờ
+hết giờ thật, bản demo có nút mô phỏng đã dạy.
+
+28
+00:02:10,833 --> 00:02:12,913
+Buổi tập chuyển sang chờ hội viên xác nhận.
+
+29
+00:02:13,750 --> 00:02:15,990
+Mai thấy buổi đang chờ và bấm xác nhận đã tập.
+
+30
+00:02:16,542 --> 00:02:19,902
+Đây mới là thời điểm hệ thống hoàn tất buổi, trừ lượt
+và ghi khoản công.
+
+31
+00:02:20,708 --> 00:02:23,108
+Quay lại gói của tôi: còn chín trên mười buổi.
+
+32
+00:02:23,667 --> 00:02:28,067
+Nếu yêu cầu xác nhận bị gửi lại, kết quả đã ghi vẫn
+giữ nguyên, không trừ lần hai.
+
+33
+00:02:28,875 --> 00:02:34,315
+Tải lại trang để đối chiếu. Hội viên xem được số dư đã
+lưu, không phải chỉ thấy thay đổi tạm trên màn hình.
+
+34
+00:02:35,125 --> 00:02:38,165
+Ở màn hình quản lý có đúng một khoản công một trăm năm
+mươi nghìn đồng.
+
+35
+00:02:38,708 --> 00:02:43,268
+Ba dấu mốc là: quét mã còn mười, hai bên xác nhận còn
+chín, và đúng một khoản công.
+
+36
+00:02:44,083 --> 00:02:48,163
+Lịch tuần gom ca huấn luyện và lớp nhóm. Lớp Yoga mẫu
+chỉ có một chỗ và đã đầy.
+
+37
+00:02:48,708 --> 00:02:51,348
+Huy chọn vào hàng chờ, hệ thống báo vị trí số một.
+
+38
+00:02:52,167 --> 00:02:57,047
+Ở phiên khác, Mai hủy chỗ đang giữ. Khi suất trống,
+người đứng đầu hàng được mời nhận chỗ trước.
+
+39
+00:02:57,875 --> 00:03:00,595
+Huy mở lại đúng lớp và nhận suất trong vòng mười phút.
+
+40
+00:03:01,125 --> 00:03:04,965
+Sau khi xác nhận, trạng thái chuyển thành đã đặt;
+không cần đăng ký lại từ đầu.
+
+41
+00:03:05,792 --> 00:03:09,632
+Hội viên chọn gói cần bảo lưu, điền ngày bắt đầu, ngày
+kết thúc và lý do.
+
+42
+00:03:10,167 --> 00:03:14,247
+Gửi yêu cầu không tự bảo lưu ngay. Quản lý sẽ kiểm tra
+và duyệt ở màn hình riêng.
+
+43
+00:03:15,083 --> 00:03:17,803
+Quản lý xem nội dung, nhập lý do xử lý rồi duyệt.
+
+44
+00:03:18,333 --> 00:03:21,613
+Nếu khoảng bảo lưu ảnh hưởng lịch đã đặt, cần xử lý
+lịch trước.
+
+45
+00:03:22,417 --> 00:03:25,697
+Chuyển nhượng khác bảo lưu. Người nhận mở yêu cầu và
+xác nhận trước.
+
+46
+00:03:26,250 --> 00:03:30,490
+Quản lý duyệt sau khi đối chiếu. Gói chuyển người sử
+dụng, không tạo thêm một lần thu tiền.
+
+47
+00:03:31,292 --> 00:03:33,532
+Quản lý ghép hội viên với huấn luyện viên phụ trách.
+
+48
+00:03:34,083 --> 00:03:36,883
+Bước phân công xác định ai được thao tác trên hồ sơ
+tập luyện.
+
+49
+00:03:37,708 --> 00:03:41,148
+Huấn luyện viên phụ trách có thể nhập số đo cùng ngày
+đo và làm giáo án.
+
+50
+00:03:41,708 --> 00:03:44,828
+Các số liệu trong ví dụ là số giả, không lấy từ khách
+thật.
+
+51
+00:03:45,667 --> 00:03:50,467
+Ngoài số đo, huấn luyện viên tạo giáo án với tên bài,
+số hiệp, số lần và mức tạ nếu cần.
+
+52
+00:03:51,000 --> 00:03:53,400
+Bài mẫu ở đây gồm ba hiệp, mười lần mỗi hiệp.
+
+53
+00:03:54,208 --> 00:03:56,048
+Mai thấy lần đo mới trong mục Tiến độ.
+
+54
+00:03:56,583 --> 00:04:00,503
+Hội viên có quyền xem hồ sơ của mình nhưng không có
+nút ghi chỉ số như huấn luyện viên.
+
+55
+00:04:01,333 --> 00:04:05,013
+Ngoài thu tại quầy, có thể tạo yêu cầu thanh toán giả
+lập cho hợp đồng.
+
+56
+00:04:05,542 --> 00:04:11,062
+Yêu cầu lấy đúng số tiền của hợp đồng và có hạn mười
+lăm phút. Trang kết quả chỉ đọc trạng thái hệ thống.
+
+57
+00:04:11,875 --> 00:04:16,835
+Ở ca thất bại, hệ thống không kích hoạt gói. Lễ tân có
+thể quay về hợp đồng để tạo yêu cầu mới.
+
+58
+00:04:17,667 --> 00:04:21,107
+Ở ca hết hạn, yêu cầu cũ không thể dùng để xác nhận
+thanh toán.
+
+59
+00:04:21,917 --> 00:04:24,397
+Ca thành công mới ghi nhận thanh toán và kích hoạt hợp
+đồng.
+
+60
+00:04:24,917 --> 00:04:28,917
+Tải lại trang vẫn hiện đúng trạng thái. Toàn bộ luồng
+này chạy giả lập, không nối ngân hàng.
+
+61
+00:04:29,750 --> 00:04:32,790
+Quản lý lọc báo cáo theo thời gian trong cơ sở mình
+phụ trách.
+
+62
+00:04:33,333 --> 00:04:38,453
+Có thể xem lượt vào cửa, số thu, số hoàn, thu ròng,
+rồi xuất CSV, Excel hoặc PDF.
+
+63
+00:04:39,292 --> 00:04:44,572
+Muốn hoàn tiền mô phỏng, quản lý phải nhập lý do. Chỉ
+áp dụng với gói chưa dùng, thu trong hai mươi bốn giờ.
+
+64
+00:04:45,375 --> 00:04:51,135
+Khi hoàn thành, hệ thống ghi một dòng hoàn và giữ lịch
+sử khoản thu. Hợp đồng bị hủy; không có giao dịch
+chuyển tiền thật.
+
+65
+00:04:51,958 --> 00:04:56,998
+Kỳ đối soát tạo theo tháng đã kết thúc. Quản lý lập
+kỳ, kiểm tra các dòng, duyệt và ghi nhận đã chi.
+
+66
+00:04:57,542 --> 00:05:00,982
+Ghi đã chi là cập nhật sổ nội bộ, không phải lệnh
+chuyển tiền ngân hàng.
+
+67
+00:05:01,792 --> 00:05:05,312
+Nhắc lịch thuộc cổng hội viên. Bản dữ liệu này chưa có
+thông báo mới.
+
+68
+00:05:05,833 --> 00:05:08,553
+Tài khoản hội viên không có menu đối soát của quản lý.
+
+69
+00:05:09,375 --> 00:05:13,295
+Quản trị hệ thống có thể đổi cơ sở, ví dụ từ Thủ Dầu
+Một sang Quận Một.
+
+70
+00:05:13,833 --> 00:05:19,193
+Danh sách hội viên được tải lại theo cơ sở đang chọn.
+Nhân viên và quản lý chỉ thao tác trong phạm vi được
+cấp.
+
+71
+00:05:20,000 --> 00:05:22,080
+Đăng xuất đưa người dùng về màn hình đăng nhập.
+
+72
+00:05:22,625 --> 00:05:26,785
+Phần quay công khai không kèm mật khẩu, danh sách
+khách thật hay thông tin thanh toán.
+
+73
+00:05:27,625 --> 00:05:34,105
+Bản bảo mật giai đoạn mười kiểm lại quyền theo phiên
+và theo chi nhánh. Chỉ hội viên và huấn luyện viên
+được phân công mới xem chỉ số tương ứng.
+
+74
+00:05:34,625 --> 00:05:40,225
+Gitleaks rà mã nguồn để phát hiện khóa và thông tin
+cấu hình nhạy cảm. Đây là kết quả diễn tập, không phải
+chứng nhận.
+
+75
+00:05:41,042 --> 00:05:47,682
+Đây là ảnh Grafana trong bài diễn tập, không phải dữ
+liệu khách. Prometheus đọc số lần xác thực bị từ chối
+trong năm phút.
+
+76
+00:05:48,208 --> 00:05:51,248
+Kịch bản thử dưới ngưỡng và vượt ngưỡng để xác nhận
+cảnh báo bật đúng lúc.
+
+77
+00:05:52,083 --> 00:05:56,723
+Bài diễn tập thu hồi lời mời kiểm phiên cần khóa bị
+chặn, còn phiên đối chứng vẫn hoạt động.
+
+78
+00:05:57,250 --> 00:06:05,810
+Sau khi kiểm mã toàn vẹn, bản sao PostgreSQL được khôi
+phục sang cơ sở dữ liệu thử riêng. Luồng quét mã, xác
+nhận buổi và ghi công được kiểm lại.
+
+79
+00:06:06,625 --> 00:06:11,425
+Đó là Nhịp Club: từ tìm gói, vào cửa, tập và đặt lớp
+tới báo cáo, đối soát và khôi phục.
+
+80
+00:06:11,958 --> 00:06:17,958
+Nếu muốn tự bấm thử, mở demo không cần đăng nhập ngay
+trên trang dự án. Toàn bộ dữ liệu demo đều là dữ liệu
+mẫu.

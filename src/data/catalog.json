@@ -1,0 +1,1018 @@
+[
+  {
+    "slug": "nhip-club",
+    "title": "Nhịp Club",
+    "category": "Web",
+    "featured": false,
+    "summary": "Hệ thống quản lý chuỗi phòng gym, Yoga và PT: từ quét QR vào cửa đến xác nhận buổi tập và đối soát tiền công.",
+    "role": "Phát triển luồng nghiệp vụ, kiểm thử và triển khai bản demo.",
+    "stack": [
+      "TypeScript",
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "NestJS",
+      "Express",
+      "Prisma",
+      "PostgreSQL",
+      "Playwright"
+    ],
+    "cover": "/project-media/source/website-DCCadhcR.png",
+    "coverAlt": "Trang chủ website Nhịp Club trên máy tính.",
+    "phoneCover": "/project-media/source/hoi-vien-DtaHS0dP.png",
+    "gallery": [
+      {
+        "src": "/project-media/source/website-DCCadhcR.png",
+        "caption": "Website · Trang chủ"
+      },
+      {
+        "src": "/project-media/source/hoi-vien-DtaHS0dP.png",
+        "caption": "Điện thoại · Cổng hội viên và thanh điều hướng dưới",
+        "mobile": true
+      },
+      {
+        "src": "/project-media/source/screen-goi-tap-ChWmoRbq.png",
+        "caption": "Demo · Gói tập của hội viên"
+      },
+      {
+        "src": "/project-media/source/screen-vao-cua-DzurgUo_.png",
+        "caption": "Demo · Kiểm tra QR tại quầy"
+      },
+      {
+        "src": "/project-media/source/screen-da-day-DRlrI08k.png",
+        "caption": "Demo · PT ghi nhận đã dạy"
+      },
+      {
+        "src": "/project-media/source/screen-xac-nhan-C_UXz3iV.png",
+        "caption": "Demo · Hội viên xác nhận còn 9/10 buổi"
+      },
+      {
+        "src": "/project-media/source/screen-tien-cong-DjUuBnZI.png",
+        "caption": "Demo · Quản lý đối chiếu tiền công"
+      },
+      {
+        "src": "/project-media/source/screen-yoga-rswblh4D.png",
+        "caption": "Demo · Giữ suất từ hàng chờ Yoga"
+      }
+    ],
+    "highlights": [
+      "Quét QR để vào cửa mà không trừ buổi PT. Chỉ khi PT và hội viên cùng xác nhận mới trừ đúng một buổi.",
+      "Đặt lịch lớp và PT, hàng chờ Yoga khi hết chỗ, bảo lưu và chuyển nhượng gói.",
+      "Phân quyền theo vai trò và chi nhánh; kiểm tra quyền xem chỉ số InBody."
+    ],
+    "caseStudy": [
+      {
+        "title": "Frontend",
+        "body": "React, Vite và Tailwind CSS cho trang khách, cổng hội viên và giao diện nhân viên."
+      },
+      {
+        "title": "Backend",
+        "body": "NestJS chạy trên Node.js với adapter Express, xử lý quyền truy cập, QR, đặt lịch, xác nhận buổi và đối soát. Thanh toán trong bản demo là mô phỏng."
+      },
+      {
+        "title": "Database",
+        "body": "PostgreSQL và Prisma lưu gói tập, lịch, sổ công và nhật ký bảo mật. Xác nhận lặp không ghi trùng tiền công."
+      },
+      {
+        "title": "Bảo mật GĐ10",
+        "body": "Diễn tập theo NIST CSF 2.0: kiểm quyền và quét mã nguồn, theo dõi cảnh báo bằng Prometheus/Grafana trong lab, thu hồi phiên và thử khôi phục PostgreSQL."
+      }
+    ],
+    "video": {
+      "src": "/project-media/nhip-club-demo/Nhip-Club-Demo-Chi-Tiet.mp4",
+      "label": "Demo chi tiết · 6:19 · 12 chương · Giọng Việt, phụ đề và dữ liệu minh họa",
+      "subs": "/project-media/nhip-club-demo/Nhip-Club-Phu-de-Chi-Tiet.srt",
+      "poster": "/project-media/nhip-club-demo/Nhip-Club-Demo-Chi-Tiet.webp"
+    },
+    "repoUrl": "https://github.com/Phuoc1234565/Fitness-Club-PT-ERP/tree/feat/gd10-security-recovery",
+    "demoUrl": "/demo/nhip-club/",
+    "demoLabel": "Demo không cần đăng nhập",
+    "appUrl": "https://nhip-club-gd5-wxxq.onrender.com/dang-nhap",
+    "demoNote": "Demo trên Vercel chỉ dùng dữ liệu minh họa. Bản có đăng nhập chạy riêng trên Render."
+  },
+  {
+    "slug": "tro-tdmu",
+    "title": "TrọTDMU",
+    "category": "Web",
+    "featured": false,
+    "summary": "Website giúp sinh viên gần Đại học Thủ Dầu Một tìm phòng theo ngân sách. Bộ ảnh mới và video dùng dữ liệu mẫu; ảnh sinh viên, chủ trọ và quản trị là giao diện bản trước.",
+    "role": "Xây dựng giao diện sinh viên và luồng quản lý tin thuê theo vai trò.",
+    "stack": [
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "Supabase",
+      "PostgreSQL",
+      "PostGIS"
+    ],
+    "highlights": [
+      "Khách tìm không dấu, lọc giá, tiện nghi và khoảng cách xấp xỉ; thấy tiền tháng tách khỏi khoản cần chuẩn bị khi dọn vào.",
+      "Sinh viên lưu phòng, xem hợp đồng, điện nước, hóa đơn và khoản chưa thu.",
+      "Chủ trọ đăng/sửa tin, cập nhật phòng còn trống và xác nhận lại tin hết hạn; quản trị duyệt tin, xử lý báo cáo và ghi hóa đơn.",
+      "Bản giao diện mới có nút chữ lớn, so sánh tối đa ba phòng và tính thử số tiền mỗi người khi ở ghép."
+    ],
+    "repoUrl": "https://github.com/Phuoc1234565/TroTDMU",
+    "video": {
+      "src": "/project-media/tro-ui-demo-day/TroTDMU-Demo-Day-Du-720p.mp4",
+      "label": "Demo 5 phút 33 giây · 7 chương · Giọng Việt và phụ đề sáng theo từng chữ",
+      "subs": "/project-media/tro-ui-demo-day/phu-de-chi-tiet.vi.srt",
+      "credits": "/project-media/tro-ui-demo-day/ghi-chu-demo.txt"
+    },
+    "cover": "/project-media/tro-ui-20261216/trotdmu-trang-chu.webp",
+    "coverAlt": "TrọTDMU · Trang chủ mới trên máy tính",
+    "phoneCover": "/project-media/tro-ui-20261216/trotdmu-mobile.webp",
+    "gallery": [
+      {
+        "src": "/project-media/tro-ui-20261216/trotdmu-trang-chu.webp",
+        "caption": "Khách · Trang chủ mới",
+        "width": 1280,
+        "height": 800,
+        "mobile": false,
+        "group": "Khách"
+      },
+      {
+        "src": "/project-media/tro-ui-20261216/trotdmu-so-sanh.webp",
+        "caption": "Khách · So sánh hai phòng theo tiền thuê, chi phí và tiền dọn vào",
+        "width": 1280,
+        "height": 800,
+        "mobile": false,
+        "group": "Khách"
+      },
+      {
+        "src": "/project-media/tro-ui-20261216/trotdmu-tinh-chi-phi.webp",
+        "caption": "Khách · Tính thử điện, nước và chia tiền ở ghép",
+        "width": 1280,
+        "height": 800,
+        "mobile": false,
+        "group": "Khách"
+      },
+      {
+        "src": "/project-media/tro-ui-20261216/trotdmu-chu-lon.webp",
+        "caption": "Khách · Chuyển sang cỡ chữ lớn",
+        "width": 1280,
+        "height": 800,
+        "mobile": false,
+        "group": "Khách"
+      },
+      {
+        "src": "/project-media/tro-ui-20261216/trotdmu-dang-nhap.webp",
+        "caption": "Khách · Giao diện đăng nhập",
+        "width": 1280,
+        "height": 800,
+        "mobile": false,
+        "group": "Khách"
+      },
+      {
+        "src": "/project-media/tro-ui-20261216/trotdmu-dang-ky.webp",
+        "caption": "Khách · Giao diện đăng ký sinh viên",
+        "width": 1280,
+        "height": 800,
+        "mobile": false,
+        "group": "Khách"
+      },
+      {
+        "src": "/project-media/tro-ui-20261216/trotdmu-mobile.webp",
+        "caption": "Khách · Trang chủ trên điện thoại",
+        "width": 390,
+        "height": 820,
+        "mobile": true,
+        "group": "Khách"
+      },
+      {
+        "src": "/project-media/tro-gd5/guest-home.webp",
+        "caption": "Khách · Trang chủ · Giao diện bản trước",
+        "width": 1280,
+        "height": 1119,
+        "mobile": false,
+        "group": "Khách"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/guest-search-1.webp",
+        "caption": "Khách · Tìm và lọc phòng · 1/2: Tìm phòng và bộ lọc · Giao diện bản trước",
+        "width": 1140,
+        "height": 841,
+        "mobile": false,
+        "group": "Khách",
+        "original": "/project-media/tro-gd5/guest-search.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/guest-search-2.webp",
+        "caption": "Khách · Tìm và lọc phòng · 2/2: Kết quả, giá thuê và chi phí tháng · Giao diện bản trước",
+        "width": 1140,
+        "height": 656,
+        "mobile": false,
+        "group": "Khách",
+        "original": "/project-media/tro-gd5/guest-search.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/guest-map-1.webp",
+        "caption": "Khách · Sơ đồ vị trí xấp xỉ · 1/3: Bộ lọc tìm phòng · Giao diện bản trước",
+        "width": 1140,
+        "height": 830,
+        "mobile": false,
+        "group": "Khách",
+        "original": "/project-media/tro-gd5/guest-map.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/guest-map-2.webp",
+        "caption": "Khách · Sơ đồ vị trí xấp xỉ · 2/3: Sơ đồ vị trí xấp xỉ · Giao diện bản trước",
+        "width": 1140,
+        "height": 729,
+        "mobile": false,
+        "group": "Khách",
+        "original": "/project-media/tro-gd5/guest-map.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/guest-map-3.webp",
+        "caption": "Khách · Sơ đồ vị trí xấp xỉ · 3/3: Danh sách kết quả bên dưới sơ đồ · Giao diện bản trước",
+        "width": 1140,
+        "height": 571,
+        "mobile": false,
+        "group": "Khách",
+        "original": "/project-media/tro-gd5/guest-map.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/guest-detail-1.webp",
+        "caption": "Khách · Chi tiết phòng và chi phí · 1/2: Tổng quan và tiện nghi · Giao diện bản trước",
+        "width": 1140,
+        "height": 656,
+        "mobile": false,
+        "group": "Khách",
+        "original": "/project-media/tro-gd5/guest-detail.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/guest-detail-2.webp",
+        "caption": "Khách · Chi tiết phòng và chi phí · 2/2: Bảng chi phí và phần liên hệ · Giao diện bản trước",
+        "width": 1140,
+        "height": 762,
+        "mobile": false,
+        "group": "Khách",
+        "original": "/project-media/tro-gd5/guest-detail.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/guest-login.webp",
+        "caption": "Khách · Đăng nhập · Giao diện mới trên máy tính · Giao diện bản trước",
+        "width": 1280,
+        "height": 940,
+        "mobile": false,
+        "group": "Khách"
+      },
+      {
+        "src": "/project-media/tro-gd5/guest-login-mobile.webp",
+        "caption": "Khách · Đăng nhập · Điện thoại · Giao diện bản trước",
+        "width": 390,
+        "height": 765,
+        "mobile": true,
+        "group": "Khách"
+      },
+      {
+        "src": "/project-media/tro-gd5/guest-signup.webp",
+        "caption": "Khách · Đăng ký · Giao diện mới trên máy tính · Giao diện bản trước",
+        "width": 1280,
+        "height": 1021,
+        "mobile": false,
+        "group": "Khách"
+      },
+      {
+        "src": "/project-media/tro-gd5/guest-signup-mobile.webp",
+        "caption": "Khách · Đăng ký · Điện thoại · Giao diện bản trước",
+        "width": 390,
+        "height": 825,
+        "mobile": true,
+        "group": "Khách"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/guest-home-mobile-1.webp",
+        "caption": "Khách · Trang chủ trên điện thoại · 1/2: Giới thiệu và nút xem phòng · Giao diện bản trước",
+        "width": 390,
+        "height": 805,
+        "mobile": true,
+        "group": "Khách",
+        "original": "/project-media/tro-gd5/guest-home-mobile.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/guest-home-mobile-2.webp",
+        "caption": "Khách · Trang chủ trên điện thoại · 2/2: Phòng trống và tiện ích người thuê · Giao diện bản trước",
+        "width": 390,
+        "height": 443,
+        "mobile": true,
+        "group": "Khách",
+        "original": "/project-media/tro-gd5/guest-home-mobile.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/student-home.webp",
+        "caption": "Sinh viên · Góc sinh viên · Giao diện bản trước",
+        "width": 1280,
+        "height": 1255,
+        "mobile": false,
+        "group": "Sinh viên"
+      },
+      {
+        "src": "/project-media/tro-gd5/student-saved.webp",
+        "caption": "Sinh viên · Phòng đã lưu · Giao diện bản trước",
+        "width": 1280,
+        "height": 1088,
+        "mobile": false,
+        "group": "Sinh viên"
+      },
+      {
+        "src": "/project-media/tro-gd5/student-budget.webp",
+        "caption": "Sinh viên · Ước tính ngân sách và chuẩn bị đi xem · Giao diện bản trước",
+        "width": 1280,
+        "height": 900,
+        "mobile": false,
+        "group": "Sinh viên"
+      },
+      {
+        "src": "/project-media/tro-gd5/student-contract.webp",
+        "caption": "Sinh viên · Hợp đồng thuê · Giao diện bản trước",
+        "width": 1280,
+        "height": 900,
+        "mobile": false,
+        "group": "Sinh viên"
+      },
+      {
+        "src": "/project-media/tro-gd5/student-utilities.webp",
+        "caption": "Sinh viên · Chỉ số và tiền điện nước · Giao diện bản trước",
+        "width": 1280,
+        "height": 900,
+        "mobile": false,
+        "group": "Sinh viên"
+      },
+      {
+        "src": "/project-media/tro-gd5/student-invoices.webp",
+        "caption": "Sinh viên · Hóa đơn tổng và khoản chưa thu · Giao diện bản trước",
+        "width": 1280,
+        "height": 900,
+        "mobile": false,
+        "group": "Sinh viên"
+      },
+      {
+        "src": "/project-media/tro-gd5/student-profile.webp",
+        "caption": "Sinh viên · Hồ sơ · Giao diện bản trước",
+        "width": 1280,
+        "height": 900,
+        "mobile": false,
+        "group": "Sinh viên"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/student-invoices-mobile-1.webp",
+        "caption": "Sinh viên · Hóa đơn trên điện thoại · 1/3: Tổng tiền chưa thu · Giao diện bản trước",
+        "width": 390,
+        "height": 552,
+        "mobile": true,
+        "group": "Sinh viên",
+        "original": "/project-media/tro-gd5/student-invoices-mobile.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/student-invoices-mobile-2.webp",
+        "caption": "Sinh viên · Hóa đơn trên điện thoại · 2/3: Tháng 12 · Chưa thu · Giao diện bản trước",
+        "width": 390,
+        "height": 361,
+        "mobile": true,
+        "group": "Sinh viên",
+        "original": "/project-media/tro-gd5/student-invoices-mobile.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/student-invoices-mobile-3.webp",
+        "caption": "Sinh viên · Hóa đơn trên điện thoại · 3/3: Tháng 11 · Đã thu · Giao diện bản trước",
+        "width": 390,
+        "height": 372,
+        "mobile": true,
+        "group": "Sinh viên",
+        "original": "/project-media/tro-gd5/student-invoices-mobile.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/landlord-home.webp",
+        "caption": "Chủ trọ · Quản lý tin phòng · Giao diện bản trước",
+        "width": 1280,
+        "height": 1392,
+        "mobile": false,
+        "group": "Chủ trọ"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/landlord-create-1.webp",
+        "caption": "Chủ trọ · Đăng tin mới · 1/3: Thông tin và khu vực · Giao diện bản trước",
+        "width": 1140,
+        "height": 749,
+        "mobile": false,
+        "group": "Chủ trọ",
+        "original": "/project-media/tro-gd5/landlord-create.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/landlord-create-2.webp",
+        "caption": "Chủ trọ · Đăng tin mới · 2/3: Giá thuê, chi phí và tiện nghi · Giao diện bản trước",
+        "width": 1140,
+        "height": 450,
+        "mobile": false,
+        "group": "Chủ trọ",
+        "original": "/project-media/tro-gd5/landlord-create.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/landlord-create-3.webp",
+        "caption": "Chủ trọ · Đăng tin mới · 3/3: Ảnh phòng và gửi duyệt · Giao diện bản trước",
+        "width": 1140,
+        "height": 400,
+        "mobile": false,
+        "group": "Chủ trọ",
+        "original": "/project-media/tro-gd5/landlord-create.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/landlord-edit-1.webp",
+        "caption": "Chủ trọ · Sửa tin và quản lý liên hệ · 1/3: Sửa mô tả và khu vực · Giao diện bản trước",
+        "width": 1140,
+        "height": 745,
+        "mobile": false,
+        "group": "Chủ trọ",
+        "original": "/project-media/tro-gd5/landlord-edit.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/landlord-edit-2.webp",
+        "caption": "Chủ trọ · Sửa tin và quản lý liên hệ · 2/3: Sửa chi phí và tiện nghi · Giao diện bản trước",
+        "width": 1140,
+        "height": 470,
+        "mobile": false,
+        "group": "Chủ trọ",
+        "original": "/project-media/tro-gd5/landlord-edit.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/landlord-edit-3.webp",
+        "caption": "Chủ trọ · Sửa tin và quản lý liên hệ · 3/3: Ảnh phòng và số liên hệ riêng · Giao diện bản trước",
+        "width": 1140,
+        "height": 744,
+        "mobile": false,
+        "group": "Chủ trọ",
+        "original": "/project-media/tro-gd5/landlord-edit.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/landlord-home-mobile-1.webp",
+        "caption": "Chủ trọ · Quản lý tin trên điện thoại · 1/3: Danh sách và phòng đang chờ duyệt · Giao diện bản trước",
+        "width": 390,
+        "height": 845,
+        "mobile": true,
+        "group": "Chủ trọ",
+        "original": "/project-media/tro-gd5/landlord-home-mobile.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/landlord-home-mobile-2.webp",
+        "caption": "Chủ trọ · Quản lý tin trên điện thoại · 2/3: Phòng có ban công · Giao diện bản trước",
+        "width": 390,
+        "height": 570,
+        "mobile": true,
+        "group": "Chủ trọ",
+        "original": "/project-media/tro-gd5/landlord-home-mobile.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/landlord-home-mobile-3.webp",
+        "caption": "Chủ trọ · Quản lý tin trên điện thoại · 3/3: Cập nhật phòng có gác lửng · Giao diện bản trước",
+        "width": 390,
+        "height": 580,
+        "mobile": true,
+        "group": "Chủ trọ",
+        "original": "/project-media/tro-gd5/landlord-home-mobile.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/admin-moderation-1.webp",
+        "caption": "Quản trị · Duyệt, từ chối hoặc ẩn tin · 1/3: Tin chờ: duyệt hoặc từ chối · Giao diện bản trước",
+        "width": 1140,
+        "height": 793,
+        "mobile": false,
+        "group": "Quản trị",
+        "original": "/project-media/tro-gd5/admin-moderation.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/admin-moderation-2.webp",
+        "caption": "Quản trị · Duyệt, từ chối hoặc ẩn tin · 2/3: Tin đã duyệt có ban công · Giao diện bản trước",
+        "width": 1140,
+        "height": 528,
+        "mobile": false,
+        "group": "Quản trị",
+        "original": "/project-media/tro-gd5/admin-moderation.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/admin-moderation-3.webp",
+        "caption": "Quản trị · Duyệt, từ chối hoặc ẩn tin · 3/3: Tin đã duyệt có gác lửng · Giao diện bản trước",
+        "width": 1140,
+        "height": 527,
+        "mobile": false,
+        "group": "Quản trị",
+        "original": "/project-media/tro-gd5/admin-moderation.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/admin-reports.webp",
+        "caption": "Quản trị · Xử lý báo cáo · Giao diện bản trước",
+        "width": 1280,
+        "height": 900,
+        "mobile": false,
+        "group": "Quản trị"
+      },
+      {
+        "src": "/project-media/tro-gd5/admin-tenants.webp",
+        "caption": "Quản trị · Quản lý người thuê và hóa đơn · Giao diện bản trước",
+        "width": 1280,
+        "height": 1378,
+        "mobile": false,
+        "group": "Quản trị"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/admin-moderation-mobile-1.webp",
+        "caption": "Quản trị · Duyệt tin trên điện thoại · 1/3: Hàng chờ và thao tác duyệt · Giao diện bản trước",
+        "width": 390,
+        "height": 886,
+        "mobile": true,
+        "group": "Quản trị",
+        "original": "/project-media/tro-gd5/admin-moderation-mobile.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/admin-moderation-mobile-2.webp",
+        "caption": "Quản trị · Duyệt tin trên điện thoại · 2/3: Tin đã duyệt · Phòng có ban công · Giao diện bản trước",
+        "width": 390,
+        "height": 531,
+        "mobile": true,
+        "group": "Quản trị",
+        "original": "/project-media/tro-gd5/admin-moderation-mobile.webp"
+      },
+      {
+        "src": "/project-media/tro-gd5/khung/admin-moderation-mobile-3.webp",
+        "caption": "Quản trị · Duyệt tin trên điện thoại · 3/3: Tin đã duyệt · Phòng có gác lửng · Giao diện bản trước",
+        "width": 390,
+        "height": 524,
+        "mobile": true,
+        "group": "Quản trị",
+        "original": "/project-media/tro-gd5/admin-moderation-mobile.webp"
+      }
+    ]
+  },
+  {
+    "slug": "xem-phim-ai-moi-ngay",
+    "title": "Xem Phim AI Mỗi Ngày",
+    "category": "Web",
+    "featured": false,
+    "summary": "Website xem phim AI nguyên bản có Vietsub. GĐ3 thêm danh mục theo mùa/tập, lịch giờ Việt Nam và trình phát có thể tự chuyển tập.",
+    "role": "Xây dựng giao diện Next.js, trình phát và luồng đồng bộ thư viện cá nhân.",
+    "stack": [
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "Supabase",
+      "PostgreSQL",
+      "Playwright"
+    ],
+    "repoUrl": "https://github.com/Phuoc1234565/Website-xem-phim",
+    "cover": "/project-media/xem-phim-ai/gd3/anh-bia.jpg",
+    "coverAlt": "Giao diện Xem Phim AI Mỗi Ngày trên máy tính và điện thoại, chụp từ bản GĐ3",
+    "coverLabel": "Bản GĐ3 trên máy tính và điện thoại · ảnh chụp giao diện thật",
+    "gallery": [
+      {
+        "src": "/project-media/xem-phim-ai/gd3/trang-chu.jpg",
+        "caption": "Trang chủ · banner After Zero và tuyển tập",
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "src": "/project-media/xem-phim-ai/gd3/kham-pha.jpg",
+        "caption": "Khám phá · lọc thể loại, mùa, năm và tình trạng",
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "src": "/project-media/xem-phim-ai/gd3/trinh-phat.jpg",
+        "caption": "Trình phát · danh sách tập và nút tự chuyển tập",
+        "width": 1440,
+        "height": 1010
+      },
+      {
+        "src": "/project-media/xem-phim-ai/gd3/dien-thoai.jpg",
+        "caption": "Màn hình xem phim trên điện thoại · 390 px",
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "highlights": [
+      "Tìm tiếng Việt có hoặc không dấu, dùng bộ lọc kết hợp và chia sẻ URL kết quả.",
+      "Chọn mùa/tập, xem lịch theo giờ Việt Nam. Tập chưa xác nhận ngày phát không có giờ tự điền.",
+      "Phát MP4 có Vietsub, nhớ vị trí khi tua hoặc tải lại. Chỉ tự chuyển tập khi bật, và dừng ở tập cuối.",
+      "Khách xem ngay. Tài khoản có thể đồng bộ tủ phim và vị trí giữa các thiết bị.",
+      "GĐ3 có lớp tích hợp HLS và đã kiểm adapter; bản phim hiện chưa triển khai công khai."
+    ],
+    "caseStudy": [
+      {
+        "title": "Frontend",
+        "body": "Next.js App Router, React, TypeScript và Tailwind CSS. Trình phát HTML5 dùng MP4; các tập hiện có đã chèn Vietsub vào video."
+      },
+      {
+        "title": "Backend",
+        "body": "Next.js Route Handlers xử lý đồng bộ. Supabase Auth quản lý phiên và xác minh danh tính; không có máy chủ Express riêng."
+      },
+      {
+        "title": "Database",
+        "body": "PostgreSQL (Supabase) dùng chính sách RLS để mỗi tài khoản chỉ truy cập dữ liệu của mình. Khách lưu cục bộ bằng localStorage."
+      },
+      {
+        "title": "Môi trường lập trình và kiểm thử",
+        "body": "Visual Studio Code, Git, GitHub, Vitest và Playwright. Đã kiểm trình phát MP4 trên Edge; HLS live và SMTP thật chưa được xác minh."
+      }
+    ]
+  },
+  {
+    "slug": "fantasy",
+    "title": "Game2D Fantasy",
+    "category": "Game",
+    "featured": true,
+    "summary": "Game nhập vai 2D góc nhìn từ trên xuống trên Android. Chọn Kiếm Sĩ hoặc Pháp Sư, khám phá Làng Tân Thủ, giao chiến ở Bãi Quái và tiến vào Hầm Ngục.",
+    "role": "",
+    "stack": [
+      "Java",
+      "Android SDK",
+      "XML",
+      "SurfaceView",
+      "Canvas",
+      "SQLite"
+    ],
+    "repoUrl": "https://github.com/Phuoc1234565/Game-2D-Fantasy-RPG-/",
+    "highlights": [],
+    "caseStudy": [
+      {
+        "title": "Từ Làng Tân Thủ đến Hầm Ngục",
+        "body": "Người chơi chọn Kiếm Sĩ hoặc Pháp Sư ở sảnh nhân vật. Joystick điều khiển hướng đi, còn các nút trên màn hình kích hoạt đòn đánh thường và kỹ năng. Từ những cuộc gặp NPC trong làng, hành trình mở ra Bãi Quái rồi đến trận đấu boss trong Hầm Ngục."
+      },
+      {
+        "title": "Một vòng chơi sau mỗi trận đánh",
+        "body": "Sau khi chiến đấu, người chơi nhặt vật phẩm vào túi, chọn trang bị cho nhân vật rồi quay lại bản đồ. Rương và cửa hàng bổ sung nguồn vật phẩm. Rèn đồ và nấu ăn mở thêm cách sử dụng nguyên liệu. Người chơi có thể chọn thú cưng đồng hành và nhận thưởng khi hoàn thành nhiệm vụ ngày."
+      },
+      {
+        "title": "Từ joystick đến khung hình",
+        "body": "Ứng dụng dùng Java và bố cục XML. Trong màn chơi, GameSurfaceView cập nhật bản đồ, NPC, quái, đạn và vật phẩm rơi theo khoảng thời gian giữa hai lần cập nhật. Để vẽ một khung hình, lớp này lấy Canvas bằng lockCanvas(), sau đó gọi unlockCanvasAndPost() để hiển thị kết quả trên SurfaceView."
+      },
+      {
+        "title": "Hai tình huống trong chiến đấu",
+        "body": "Boss chuyển sang pha 2 khi còn 66% máu hoặc thấp hơn và pha 3 từ 33% trở xuống. Sau animation chết của quái, handleEnemyDeathAndDrops gọi markRewarded() trước khi xử lý vàng và vật phẩm. Cờ này được đánh dấu trong một hàm đồng bộ và khiến lần gọi lặp cho cùng con quái thoát trước khi phát thưởng."
+      },
+      {
+        "title": "Lưu tiến trình theo tài khoản",
+        "body": "DatabaseHelper tạo các bảng SQLite cho tài khoản, nhân vật, túi đồ, tiến trình và lịch sử chiến đấu. SharedPreferences giữ những trạng thái nhỏ theo tài khoản. Chẳng hạn, PetManager nhớ thú cưng đang được chọn, còn DailyQuests ghi tiến độ từng nhiệm vụ và việc người chơi đã nhận thưởng hay chưa."
+      },
+      {
+        "title": "Hai mốc phát triển",
+        "body": "GĐ1 hoàn thành màn hình chính và sảnh chọn chức nghiệp. GĐ2 nối các màn hình này với vòng chơi trên bản đồ, chiến đấu và hệ thống vật phẩm, đồng thời bổ sung hiệu ứng sprite, âm thanh và lịch sử chiến đấu."
+      }
+    ],
+    "cover": "/project-media/fantasy-home-preview.webp",
+    "coverAlt": "Game2D Fantasy · Menu ISEKAI RPG với bố cục XML hiện tại",
+    "coverLabel": "Xem trước menu dựng từ activity_main_menu.xml và nền gốc · Không phải ảnh gameplay",
+    "gallery": [
+      {
+        "src": "/project-media/fantasy-home-preview.webp",
+        "caption": "Game2D Fantasy · Menu ISEKAI RPG với bố cục XML hiện tại",
+        "width": 1100,
+        "height": 619,
+        "mobile": false
+      }
+    ]
+  },
+  {
+    "slug": "music-app",
+    "title": "MusicApp",
+    "category": "Android",
+    "featured": false,
+    "summary": "App nghe nhạc Android với thư viện cá nhân, tìm nhạc Việt trên Audius và karaoke từng chữ cho bài có dữ liệu đồng bộ.",
+    "role": "Phát triển giao diện Android, trình phát, thư viện và luồng nhập lời karaoke.",
+    "stack": [
+      "Java",
+      "Android XML",
+      "Media3",
+      "Audius API",
+      "Firebase"
+    ],
+    "cover": "/project-media/source/home-MlblolM6.png",
+    "coverAlt": "Trang chủ MusicApp tông than chì và hổ phách với mục Nghe nhạc Việt.",
+    "gallery": [
+      {
+        "src": "/project-media/source/home-MlblolM6.png",
+        "caption": "Trang chủ"
+      },
+      {
+        "src": "/project-media/source/player-Cvr5rXAk.png",
+        "caption": "Trình phát"
+      },
+      {
+        "src": "/project-media/source/library-BjDYqVnv.png",
+        "caption": "Thư viện"
+      }
+    ],
+    "caseStudy": [
+      {
+        "title": "Android",
+        "body": "Media3 ExoPlayer và MediaSession điều khiển phát nhạc. Karaoke đọc thời điểm từng chữ từ Enhanced LRC của đúng bản thu."
+      },
+      {
+        "title": "Backend",
+        "body": "Firebase Authentication quản lý đăng nhập. Audius API tìm và phát nhạc. Dự án không có server tự viết."
+      },
+      {
+        "title": "Database",
+        "body": "Cloud Firestore (Firebase) lưu danh mục bài hát, hồ sơ, yêu thích, lịch sử và playlist. SharedPreferences giữ một số dữ liệu và thiết lập trên thiết bị."
+      }
+    ],
+    "highlights": [
+      "Tìm kiếm tiếng Việt không dấu, hẹn giờ ngủ và thư viện cá nhân.",
+      "Lời chưa đồng bộ vẫn đọc được, không tô chữ theo mốc đoán."
+    ],
+    "repoUrl": "https://github.com/Phuoc1234565/MusicApp"
+  },
+  {
+    "slug": "quiz",
+    "title": "Thư viện trắc nghiệm",
+    "category": "Web",
+    "featured": false,
+    "summary": "Một nơi để ôn theo chương, làm đề thử và hiểu vì sao một đáp án đúng.",
+    "role": "Phát triển website ôn tập và đưa bản học viên lên Vercel.",
+    "stack": [
+      "JavaScript",
+      "Vercel"
+    ],
+    "highlights": [
+      "Sinh đề giữa kỳ từ ngân hàng câu hỏi môn Quản trị hệ thống.",
+      "Tạo bản nháp bộ câu hỏi từ Word, PDF hoặc ảnh để rà soát trước khi duyệt.",
+      "Tách quyền học viên và quản trị trên cùng tên miền."
+    ],
+    "cover": "/project-media/source/quiz-zG5yy5bK.webp",
+    "coverAlt": "Màn hình đăng nhập của Thư viện trắc nghiệm, bên trái là phần giới thiệu cách ôn theo chương.",
+    "demoUrl": "https://thu-vien-trac-nghiem.vercel.app/",
+    "demoNote": "Cần tài khoản để vào khu học viên."
+  },
+  {
+    "slug": "food",
+    "title": "Food Store",
+    "category": "Web",
+    "featured": false,
+    "summary": "Đồ án giao diện cửa hàng đồ ăn với danh sách sản phẩm và giỏ hàng.",
+    "role": "",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "highlights": [
+      "Các trang HTML riêng cho sản phẩm, giỏ hàng, bài viết và liên hệ."
+    ],
+    "repoUrl": "https://github.com/Phuoc1234565/DoAn-Front-end",
+    "cover": "/project-media/food-home.webp",
+    "coverAlt": "Food Store · Trang chủ và khu giới thiệu món ăn",
+    "gallery": [
+      {
+        "src": "/project-media/food-home.webp",
+        "caption": "Food Store · Trang chủ và khu giới thiệu món ăn",
+        "width": 1280,
+        "height": 892,
+        "mobile": false
+      },
+      {
+        "src": "/project-media/food-menu-view.webp",
+        "caption": "Danh sách món ăn · Thẻ sản phẩm, đánh giá và giá mẫu",
+        "width": 1200,
+        "height": 745,
+        "mobile": false
+      },
+      {
+        "src": "/project-media/food-sale-view.webp",
+        "caption": "Banner khuyến mãi · Khu ưu đãi trong trang chủ",
+        "width": 1200,
+        "height": 293,
+        "mobile": false
+      },
+      {
+        "src": "/project-media/food-login-view.webp",
+        "caption": "Giao diện đăng nhập và đăng ký · Không nhập thông tin thật",
+        "width": 1200,
+        "height": 745,
+        "mobile": false
+      }
+    ]
+  },
+  {
+    "slug": "plate",
+    "title": "PlateVN",
+    "category": "Android",
+    "featured": false,
+    "summary": "Đọc biển số xe máy và ô tô ngay từ camera điện thoại.",
+    "role": "Tham gia phát triển ứng dụng nhận dạng biển số trên Android.",
+    "stack": [
+      "Java",
+      "CameraX",
+      "ML Kit"
+    ],
+    "highlights": [
+      "Dùng CameraX để lấy khung hình và ML Kit để nhận dạng ký tự.",
+      "Dùng Firebase Auth để đăng nhập và Firestore để lưu dữ liệu."
+    ],
+    "repoUrl": "https://github.com/Phuoc1234565/Plate-App",
+    "cover": "/project-media/plate-home.webp",
+    "coverAlt": "PlateVN · Trang chủ và lối tắt quét biển số",
+    "gallery": [
+      {
+        "src": "/project-media/plate-home.webp",
+        "caption": "PlateVN · Trang chủ và lối tắt quét biển số",
+        "width": 540,
+        "height": 1200,
+        "mobile": true
+      },
+      {
+        "src": "/project-media/plate-manual.webp",
+        "caption": "PlateVN · Màn tra cứu biển số thủ công",
+        "width": 540,
+        "height": 1200,
+        "mobile": true
+      }
+    ]
+  },
+  {
+    "slug": "check-in",
+    "title": "Student Check-in",
+    "category": "Android",
+    "featured": false,
+    "summary": "Điểm danh theo lớp bằng mã vạch trên thẻ sinh viên.",
+    "role": "",
+    "stack": [
+      "Java",
+      "Supabase",
+      "SQL"
+    ],
+    "highlights": [
+      "AttendanceRepository quản lý dữ liệu điểm danh, tách khỏi dữ liệu lớp và xác thực.",
+      "Bộ truy vấn SQL đi kèm minh họa cách xem buổi học và tỷ lệ chuyên cần."
+    ],
+    "repoUrl": "https://github.com/Phuoc1234565/Student-Check-in-App",
+    "cover": "/project-media/check-in-home-preview.webp",
+    "coverAlt": "Student Check-in · Xem trước trang chủ sinh viên",
+    "coverLabel": "Xem trước fragment_home.xml trong activity_main.xml · Dữ liệu mẫu",
+    "gallery": [
+      {
+        "src": "/project-media/check-in-home-preview.webp",
+        "caption": "Student Check-in · Xem trước trang chủ sinh viên",
+        "width": 684,
+        "height": 1180,
+        "mobile": true
+      }
+    ]
+  },
+  {
+    "slug": "fruit",
+    "title": "Fruit Slash",
+    "category": "Game",
+    "featured": false,
+    "summary": "Trò chơi chém trái cây bằng thao tác vuốt trên màn hình Android.",
+    "role": "Phát triển game 2D trên Android bằng Java.",
+    "stack": [
+      "Java",
+      "Android Studio",
+      "Gradle"
+    ],
+    "highlights": [
+      "GameActivity điều khiển màn chơi, BladeTrailView vẽ vệt chém theo thao tác vuốt.",
+      "Tách màn chọn chế độ, màn chơi và màn kết quả."
+    ],
+    "repoUrl": "https://github.com/Phuoc1234565/Fruit-Slash",
+    "cover": "/project-media/fruit-ui.webp",
+    "coverAlt": "Fruit Slash · Bản xem trước menu từ layout Android",
+    "coverLabel": "Xem trước từ layout XML và vector gốc · Không phải ảnh gameplay",
+    "gallery": [
+      {
+        "src": "/project-media/fruit-ui.webp",
+        "caption": "Fruit Slash · Bản xem trước menu từ layout Android",
+        "width": 710,
+        "height": 1250,
+        "mobile": true
+      }
+    ]
+  },
+  {
+    "slug": "gallery",
+    "title": "GalleryApp",
+    "category": "Android",
+    "featured": false,
+    "summary": "Quản lý ảnh theo album, xem và chỉnh sửa ảnh trên điện thoại.",
+    "role": "",
+    "stack": [
+      "Java",
+      "XML",
+      "Firebase"
+    ],
+    "highlights": [
+      "Các màn hình thư viện, album, chỉnh sửa và thùng rác được tách thành Activity riêng.",
+      "Màn hình tài khoản đọc và cập nhật hồ sơ người dùng trên Firestore."
+    ],
+    "repoUrl": "https://github.com/Phuoc1234565/GalleryApp",
+    "cover": "/project-media/gallery-home-preview.webp",
+    "coverAlt": "GalleryApp · Xem trước màn ảnh, video và bộ lọc",
+    "coverLabel": "Xem trước activity_main.xml với ảnh mẫu từ repo · Không phải ảnh chụp app đang chạy",
+    "gallery": [
+      {
+        "src": "/project-media/gallery-home-preview.webp",
+        "caption": "GalleryApp · Xem trước màn ảnh, video và bộ lọc",
+        "width": 684,
+        "height": 1180,
+        "mobile": true
+      }
+    ]
+  },
+  {
+    "slug": "weather",
+    "title": "Weather App",
+    "category": "Android",
+    "featured": false,
+    "summary": "Tra cứu dự báo thời tiết theo địa điểm và lưu những nơi thường xem.",
+    "role": "",
+    "stack": [
+      "Java",
+      "Android",
+      "OpenWeather"
+    ],
+    "highlights": [
+      "OpenWeatherService phụ trách giao tiếp với dịch vụ thời tiết.",
+      "Ứng dụng tách màn tìm địa điểm, danh sách yêu thích và dự báo chi tiết."
+    ],
+    "repoUrl": "https://github.com/Phuoc1234565/Weather-App",
+    "cover": "/project-media/weather-home-preview.webp",
+    "coverAlt": "Weather App · Xem trước màn thời tiết hiện tại",
+    "coverLabel": "Xem trước activity_main.xml · Trạng thái chưa có dữ liệu dự báo",
+    "gallery": [
+      {
+        "src": "/project-media/weather-home-preview.webp",
+        "caption": "Weather App · Xem trước màn thời tiết hiện tại",
+        "width": 684,
+        "height": 1180,
+        "mobile": true
+      }
+    ]
+  },
+  {
+    "slug": "battery",
+    "title": "Battery Saver",
+    "category": "Android",
+    "featured": false,
+    "summary": "Theo dõi tình trạng pin, xem thống kê và các chế độ quản lý pin.",
+    "role": "",
+    "stack": [
+      "Java",
+      "XML",
+      "Gradle"
+    ],
+    "highlights": [
+      "Mỗi màn hình có một Fragment Java và một layout XML tương ứng.",
+      "MainActivity quản lý thanh điều hướng dưới và ngăn điều hướng bên."
+    ],
+    "repoUrl": "https://github.com/Phuoc1234565/BatteryApp",
+    "cover": "/project-media/battery-home-preview.webp",
+    "coverAlt": "Battery Saver · Xem trước màn tổng quan pin",
+    "coverLabel": "Xem trước fragment_home.xml trong activity_main.xml · Không có số đo thiết bị",
+    "gallery": [
+      {
+        "src": "/project-media/battery-home-preview.webp",
+        "caption": "Battery Saver · Xem trước màn tổng quan pin",
+        "width": 684,
+        "height": 1180,
+        "mobile": true
+      }
+    ]
+  },
+  {
+    "slug": "churn",
+    "title": "Customer Churn Prediction",
+    "category": "Khác",
+    "featured": false,
+    "summary": "Phân tích hồ sơ khách hàng để dự đoán khả năng rời bỏ dịch vụ.",
+    "role": "",
+    "stack": [
+      "Python",
+      "Flask",
+      "scikit-learn",
+      "SQLite"
+    ],
+    "highlights": [
+      "Mô hình Random Forest xử lý dữ liệu từ một hồ sơ hoặc danh sách CSV.",
+      "Giao diện Flask hiển thị kết quả và lưu lịch sử dự đoán bằng SQLite."
+    ],
+    "repoUrl": "https://github.com/Phuoc1234565/ChuyenDeXuLyDuLieu",
+    "cover": "/project-media/churn-form.webp",
+    "coverAlt": "Customer Churn · Biểu mẫu dự đoán từng hồ sơ",
+    "gallery": [
+      {
+        "src": "/project-media/churn-form.webp",
+        "caption": "Customer Churn · Biểu mẫu dự đoán từng hồ sơ",
+        "width": 1280,
+        "height": 892,
+        "mobile": false
+      },
+      {
+        "src": "/project-media/churn-batch.webp",
+        "caption": "Customer Churn · Màn tải CSV để dự đoán hàng loạt",
+        "width": 1280,
+        "height": 892,
+        "mobile": false
+      }
+    ]
+  }
+]

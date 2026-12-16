@@ -9,24 +9,24 @@ import Icon from './Icon.vue'
   <footer id="contact" class="site-footer" tabindex="-1">
     <div class="wrap">
       <div class="footer-grid">
-        <div v-reveal class="footer-copy">
+        <div class="footer-copy">
           <p class="footer-label"><FlowerMark/> Kết nối</p>
-          <h2>Cùng làm một điều <em>hay ho.</em></h2>
+          <h2>Liên hệ với mình</h2>
           <p>Mình là {{ profile.fullName }}. Bạn muốn trao đổi về một dự án hoặc cơ hội thực tập? Gửi mình một email nhé.</p>
         </div>
-        <nav v-reveal="1" class="footer-links" aria-label="Liên hệ">
+        <nav class="footer-links" aria-label="Liên hệ">
           <a class="contact-row contact-main" :href="'mailto:' + profile.email">
-            <span><strong>Gửi email</strong><small>{{ profile.email }}</small></span><span aria-hidden="true">↗</span>
+            <span><strong>Gửi email</strong><small>{{ profile.email }}</small></span><Icon name="up-right"/>
           </a>
           <a class="contact-row" :href="profile.github">
-            <span class="contact-social"><Icon name="github"/><strong>GitHub</strong></span><span aria-hidden="true">↗</span>
+            <span class="contact-social"><Icon name="github"/><strong>GitHub</strong></span><Icon name="up-right"/>
           </a>
         </nav>
       </div>
       <div class="footer-bottom">
         <small>© {{ profile.fullName }}</small>
         <div>
-          <a href="/#top">Về đầu trang <span aria-hidden="true">↑</span></a>
+          <a href="/#top">Về đầu trang <Icon name="up"/></a>
         </div>
       </div>
     </div>

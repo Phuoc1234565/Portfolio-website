@@ -1,38 +1,63 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import Icon from './Icon.vue'
+import { computed, ref, watch } from 'vue'
 import { projects, type Project } from '../data/projects'
 import { profile } from '../data/profile'
 import ProjectCard from './ProjectCard.vue'
 import ProjectConfirm from './ProjectConfirm.vue'
-import FantasyMap from './FantasyMap.vue'
 import '../styles/projects.css'
 
-const groups = ['Tất cả', ...new Set(projects.map(p => p.category))]
-const selected = ref('Tất cả'), query = ref('')
-const normalized = (s:string) => s.toLocaleLowerCase('vi').normalize('NFD').replace(/\p{M}/gu,'').replace(/đ/g,'d').trim()
-const matching = computed(()=>projects.filter(p=>normalized([p.title,...p.stack].join(' ')).includes(normalized(query.value))))
+const groups = ['Tất cả', ...new Set(projects.map(p=>p.category))]
+const params = new URLSearchParams(location.search)
+const initial = params.get('loai') || ''
+const selected = ref(groups.includes(initial) ? initial : 'Tất cả')
+const query = ref(params.get('tim') || '')
+const spotlight = projects.find(p=>p.slug==='nhip-club')!
+const normalized = (s:string) => s.toLocaleLowerCase('vi').normalize('NFD').replace(/\p{M}/gu,'').replace(/đ/g,'d').replace(/[^a-z0-9]+/g,' ').trim()
+const matching = computed(() => {
+  const needle = normalized(query.value)
+  return projects.filter(p => {
+    const haystack = normalized([p.title,p.slug,p.summary,p.category,...p.stack].join(' '))
+    return !needle || needle.split(' ').every(word => haystack.includes(word)) ||
+      haystack.replace(/ /g,'').includes(needle.replace(/ /g,''))
+  })
+})
 const filtered = computed(()=>matching.value.filter(p=>selected.value==='Tất cả'||p.category===selected.value))
 const detail = ref<InstanceType<typeof ProjectConfirm>>()
-const game = projects.find(p=>p.featured)!
-function show(item:Project, trigger:HTMLElement){ detail.value?.show(item,trigger) }
+function show(item: Project, trigger: HTMLElement){ detail.value?.show(item,trigger) }
 function reset(){selected.value='Tất cả';query.value=''}
+watch([selected,query],()=>{
+  const url=new URL(location.href)
+  if(selected.value==='Tất cả')url.searchParams.delete('loai');else url.searchParams.set('loai',selected.value)
+  if(query.value.trim())url.searchParams.set('tim',query.value.trim());else url.searchParams.delete('tim')
+  history.replaceState(null,'',url)
+})
 </script>
+
 <template>
-  <section id="work" tabindex="-1" class="work wrap section" aria-labelledby="game-title">
-    <article class="game-spot" v-reveal>
-      <div><p class="category">Dự án nổi bật</p><h2 id="game-title">Game2D <em>Fantasy</em></h2>
-        <p>{{ game.summary }}</p><div class="tags"><span v-for="tag in game.stack" :key="tag">{{tag}}</span></div>
-        <div class="flex flex-wrap gap-3"><button class="btn primary" aria-haspopup="dialog" @click="show(game,$event.currentTarget as HTMLElement)">Xem chi tiết</button><a class="btn secondary" :href="game.repoUrl">Xem mã nguồn</a></div>
-      <div class="spot-notes"><div><strong>Boss 3 pha</strong><span>Chuyển pha ở 66% và 33% máu</span></div><div><strong>Vòng chơi tự xây</strong><span>Java · SurfaceView · Canvas</span></div></div>
-      </div><FantasyMap/>
+  <section id="work" tabindex="-1" class="work wrap section ux-work" aria-labelledby="work-title">
+    <div class="ux-heading"><p class="category">Dự án</p><h2 id="work-title">Những dự án mình đã làm</h2><p>Ảnh giao diện, cách hoạt động và mã nguồn theo từng dự án.</p></div>
+    <article class="ux-spotlight">
+      <figure><img v-if="spotlight.cover" :src="spotlight.cover" :alt="spotlight.coverAlt || spotlight.title" width="1280" height="800" loading="lazy" decoding="async"/><figcaption>Nhịp Club · Ảnh giao diện</figcaption></figure>
+      <div class="ux-spot-copy">
+        <p class="category">Dự án nổi bật / Website</p>
+        <h3>{{ spotlight.title }}</h3><p>{{ spotlight.summary }}</p>
+        <p class="ux-spot-fact">Quét QR · Đặt lớp · Theo dõi buổi PT</p>
+        <button class="btn primary" type="button" aria-haspopup="dialog" @click="show(spotlight,$event.currentTarget as HTMLElement)">Xem hồ sơ <Icon name="up-right"/></button>
+      </div>
     </article>
-    <div class="catalog-head"><div class="catalog-copy" v-reveal><p class="category">Danh mục</p><h2 class="display">Tất cả <em>dự án.</em></h2><p>{{ projects.length }} dự án web, ứng dụng Android, game và thử nghiệm kỹ thuật.</p></div>
-      <label class="search-label">Tìm dự án<input v-model="query" type="search" placeholder="Tên hoặc công nghệ"/></label>
+    <div class="ux-catalog">
+      <div class="ux-catalog-tools">
+        <div><h3>Danh mục dự án</h3><p class="ux-result" role="status" aria-live="polite">{{ filtered.length }} / {{ projects.length }} dự án</p></div>
+        <label class="ux-search">Tìm dự án<input v-model="query" type="search" placeholder="Ví dụ: React, TrọTDMU"/></label>
+      </div>
+      <div class="filters ux-filters" role="group" aria-label="Lọc theo loại dự án">
+        <button v-for="group in groups" :key="group" :aria-pressed="selected===group" @click="selected=group">{{ group==='Web'?'Website':group }} <small>{{ group==='Tất cả'?matching.length:matching.filter(p=>p.category===group).length }}</small></button>
+      </div>
+      <div class="ux-project-list"><ProjectCard v-for="(p,i) in filtered" :key="p.slug" :project="p" :reveal-index="i" @detail="show"/></div>
+      <div v-if="!filtered.length" class="ux-empty"><h4>Không tìm thấy dự án</h4><p>Thử tên, công nghệ khác hoặc bỏ bộ lọc.</p><button class="btn secondary" @click="reset">Xóa bộ lọc</button></div>
+      <a class="ux-inline" :href="profile.repositories">Xem kho mã trên GitHub <Icon name="up-right"/></a>
     </div>
-    <div class="filters" role="group" aria-label="Lọc theo loại dự án"><button v-for="group in groups" :key="group" :aria-pressed="selected===group" @click="selected=group">{{group==='Web'?'Website':group}} <small>{{group==='Tất cả'?matching.length:matching.filter(p=>p.category===group).length}}</small></button></div>
-    <p class="catalog-result" role="status"><span :key="filtered.length">{{ filtered.length }} / {{ projects.length }} dự án</span></p>
-    <TransitionGroup name="catalog" tag="div" class="projects-grid grid md:grid-cols-2" :class="{single:filtered.length===1}"><ProjectCard v-for="(item, index) in filtered" :key="item.slug" :project="item" :reveal-index="index" @detail="show"/></TransitionGroup>
-    <div v-if="!filtered.length" class="empty"><p>Không tìm thấy dự án phù hợp.</p><button class="text-button" @click="reset">Xóa bộ lọc</button></div>
-    <a class="more-link" :href="profile.repositories">Xem thêm trên GitHub</a><ProjectConfirm ref="detail"/>
+    <ProjectConfirm ref="detail"/>
   </section>
 </template>
