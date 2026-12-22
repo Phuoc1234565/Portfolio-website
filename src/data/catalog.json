@@ -85,7 +85,7 @@
       "poster": "/project-media/nhip-club-demo/Nhip-Club-Demo-Chi-Tiet.webp"
     },
     "repoUrl": "https://github.com/Phuoc1234565/Fitness-Club-PT-ERP/tree/feat/gd10-security-recovery",
-    "demoUrl": "/demo/nhip-club/",
+    "demoUrl": "https://pixel-workfolio.vercel.app/demo/nhip-club/",
     "demoLabel": "Demo không cần đăng nhập",
     "appUrl": "https://nhip-club-gd5-wxxq.onrender.com/dang-nhap",
     "demoNote": "Demo trên Vercel chỉ dùng dữ liệu minh họa. Bản có đăng nhập chạy riêng trên Render."
