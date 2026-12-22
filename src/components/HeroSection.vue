@@ -20,7 +20,7 @@ const cv = computed(() => import.meta.env.VITE_PUBLIC_CV === 'verified'
       <h1 id="hero-title"><span class="name-line">Nguyễn</span><span class="name-line">{{ profile.name }}</span></h1>
       <p class="spread-bio">Sinh viên Công nghệ thông tin tại Đại học Thủ Dầu Một. Mình xây website, ứng dụng Android và game 2D.</p>
       <div class="hero-actions">
-        <a class="btn primary" href="#work">Xem dự án <Icon name="down"/></a>
+        <a class="btn primary" href="#featured">Xem dự án <Icon name="down"/></a>
         <a v-if="cv" class="btn secondary" :href="cv" download="Nguyen-The-Phuoc-CV.pdf">Tải CV <Icon name="up-right"/></a>
         <a class="btn secondary" :href="profile.github">GitHub <Icon name="up-right"/></a>
       </div>
