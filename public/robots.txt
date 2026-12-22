@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://pixel-workfolio.vercel.app/sitemap.xml

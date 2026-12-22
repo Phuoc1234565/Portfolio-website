@@ -1,9 +1,14 @@
 <script setup lang="ts">
-defineProps<{ name: 'github' | 'menu' | 'close' | 'moon' | 'sun' | 'scan' | 'fruit' | 'code' | 'book' | 'layers' | 'person' | 'video' | 'play' | 'audio' | 'braces' | 'device' | 'database' | 'triangle' | 'cloud' | 'route' }>()
+defineProps<{ name: 'github' | 'menu' | 'close' | 'moon' | 'sun' | 'scan' | 'fruit' | 'code' | 'book' | 'layers' | 'person' | 'video' | 'play' | 'audio' | 'braces' | 'device' | 'database' | 'triangle' | 'cloud' | 'route' | 'up-right' | 'down' | 'left' | 'right' | 'up' }>()
 </script>
 <template>
   <span v-if="name === 'github'" class="icon github-mark" aria-hidden="true"></span>
   <svg v-else class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path v-if="name === 'up-right'" d="M5 19 19 5M9 5h10v10"/>
+    <path v-if="name === 'down'" d="M12 4v16m-6-6 6 6 6-6"/>
+    <path v-if="name === 'up'" d="M12 20V4m-6 6 6-6 6 6"/>
+    <path v-if="name === 'left'" d="M20 12H4m7-7-7 7 7 7"/>
+    <path v-if="name === 'right'" d="M4 12h16m-7-7 7 7-7 7"/>
     <path v-if="name === 'menu'" d="M3 7h18M3 12h18M3 17h18"/>
     <path v-if="name === 'close'" d="m5 5 14 14m0-14L5 19"/>
     <path v-if="name === 'moon'" d="M20.5 14A8.5 8.5 0 0 1 10 3.5 8.7 8.7 0 1 0 20.5 14Z"/>

@@ -12,6 +12,9 @@ async function show(item: Project, trigger: HTMLElement) {
   await nextTick()
   if (!dialog.value?.open) dialog.value?.showModal()
 }
+function rememberCatalog() {
+  try { sessionStorage.setItem('portfolio-catalog-return', '/'+location.search+'#work') } catch {}
+}
 function close() { dialog.value?.close() }
 function restore() { opener?.focus({ preventScroll: true }) }
 defineExpose({ show })
@@ -26,7 +29,7 @@ defineExpose({ show })
       <p id="confirm-description">Xem ảnh, công nghệ và cách dự án hoạt động trên trang chi tiết riêng.</p>
       <div class="confirm-actions">
         <button class="btn secondary" type="button" autofocus @click="close">Hủy</button>
-        <a class="btn primary" :href="projectHref(project.slug)">Xác nhận mở</a>
+        <a class="btn primary" :href="projectHref(project.slug)" @click="rememberCatalog">Xác nhận mở</a>
       </div>
     </section>
   </dialog>

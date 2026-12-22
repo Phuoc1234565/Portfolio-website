@@ -1,0 +1,9 @@
+.nhip-chapters{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:.75rem 1.25rem;margin:1.35rem 0 .3rem;padding:1.15rem 0 .4rem;border-top:1px solid currentColor;color:inherit}
+.nhip-chapters h3{font:inherit;font-size:1.15rem;font-weight:700;margin:0}
+.nhip-chapters-count{font-size:.83rem;opacity:.72}
+.nhip-chapters ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));gap:.5rem;grid-column:1/-1;list-style:none;margin:0;padding:0}
+.nhip-chapters button{width:100%;min-height:44px;display:grid;grid-template-columns:3.1em minmax(0,1fr);align-items:center;gap:.45rem;text-align:left;font:inherit;font-size:.88rem;cursor:pointer;padding:.55rem .68rem;color:inherit;background:transparent;border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:.52rem}
+.nhip-chapters button span:first-child{font-variant-numeric:tabular-nums;opacity:.76;font-weight:700}
+.nhip-chapters button:hover,.nhip-chapters button[aria-current]{background:#e2eed9;color:#172b1e;border-color:#64835e}
+.nhip-chapters button:focus-visible,.nhip-chapters a:focus-visible{outline:2px solid #419260;outline-offset:3px}
+.nhip-chapters-short{grid-column:1/-1;justify-self:start;font-size:.88rem;text-decoration:underline}

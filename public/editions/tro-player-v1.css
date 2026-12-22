@@ -1,0 +1,81 @@
+
+.tro-player-controls {
+  --tro-ink: #233b30;
+  --tro-paper: #faf9f0;
+  --tro-edge: #c8d3c4;
+  --tro-hover: #e8efe2;
+  color: var(--tro-ink);
+  min-width: 0;
+  margin: .65rem 0 .85rem;
+  font: 500 .875rem/1.4 system-ui, sans-serif;
+}
+.tro-player-controls * { box-sizing: border-box; }
+.tro-player-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .5rem;
+}
+.tro-player-seek { display: flex; gap: .4rem; }
+.tro-player-controls button, .tro-player-controls summary {
+  font: inherit;
+  color: inherit;
+  border: 1px solid var(--tro-edge);
+  background: var(--tro-paper);
+  border-radius: .55rem;
+  cursor: pointer;
+  min-height: 44px;
+  min-width: 44px;
+  padding: .4rem .7rem;
+  touch-action: manipulation;
+}
+.tro-player-controls summary { display: flex; align-items: center; list-style: none; }
+.tro-player-controls summary::-webkit-details-marker { display: none; }
+.tro-player-controls button:hover, .tro-player-controls summary:hover { background: var(--tro-hover); }
+.tro-player-controls :is(button, summary):focus-visible { outline: 2px solid #315742; outline-offset: 2px; }
+.tro-player-seek span { font-size: 1.1rem; line-height: 1; }
+.tro-player-settings { position: relative; }
+.tro-player-settings summary { gap: .35rem; }
+.tro-player-settings[open] > summary { background: var(--tro-hover); }
+.tro-player-dots { font-weight: 800; font-size: 1.4rem; line-height: 1; }
+.tro-player-options {
+  position: absolute;
+  z-index: 4;
+  inset-inline-end: 0;
+  inset-block-start: calc(100% + .35rem);
+  display: grid;
+  gap: .25rem;
+  width: min(15.25rem, 75vw);
+  border: 1px solid var(--tro-edge);
+  border-radius: .7rem;
+  background: var(--tro-paper);
+  box-shadow: 0 .6rem 1.4rem #233b302b;
+  padding: .5rem;
+}
+.tro-player-options-title { display: block; font-weight: 750; padding: .15rem .35rem; }
+.tro-player-options button { display: flex; justify-content: space-between; align-items: center; gap: .5rem; text-align: left; }
+.tro-player-options button[aria-pressed=true], .tro-player-chapters button[aria-current=true] {
+  background: var(--tro-hover);
+  border-color: #69826b;
+  box-shadow: inset 3px 0 #315742;
+}
+.tro-player-status:empty { margin: 0; height: 0; }
+.tro-player-status:not(:empty) { margin: .4rem 0; min-height: 1.35rem; }
+.tro-player-chapters { margin-top: .55rem; }
+.tro-player-chapters summary { justify-content: space-between; font-weight: 700; }
+.tro-player-chapters summary::after { content: '▾'; }
+.tro-player-chapters[open] summary::after { transform: rotate(180deg); }
+.tro-player-chapters ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: .35rem; padding: .5rem 0 0; margin: 0; list-style: none; }
+.tro-player-chapters li { min-width: 0; }
+.tro-player-chapters button { display: flex; align-items: center; gap: .55rem; width: 100%; height: 100%; text-align: left; overflow-wrap: anywhere; }
+.tro-player-stamp { font-variant-numeric: tabular-nums; font-weight: 750; min-width: 2.1rem; flex-shrink: 0; }
+.tro-player-controls[data-loading] :is([data-seek], [data-quality], .tro-player-chapters button) { opacity: .7; cursor: progress; }
+@media (max-width: 359px) {
+  .tro-player-controls { font-size: .8rem; }
+  .tro-player-controls button, .tro-player-controls summary { padding-inline: .46rem; }
+}
+
+
+.tro-player-options .tro-player-seek-menu { display:flex; gap:.35rem; }
+.tro-player-options .tro-player-seek-menu button { flex:1; min-width:0; justify-content:center; text-align:center; }
